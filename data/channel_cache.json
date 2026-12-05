@@ -5840,18 +5840,17 @@
     "country": "الكاريبي"
   },
   "beinsports3": {
-    "id": "EMUkUtBtmCJbgXQTFxdG",
+    "id": "9YwDwPNqcXnyx5EhzLZu",
     "name": "beIN SPORTS 3",
-    "displayName": "beIN Sports 3 France",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_EMUkUtBtmCJbgXQTFxdG_logo.png",
-    "satellite": "استرا 19",
-    "satelliteEn": "Astra 19.2E",
-    "frequency": "11856 V 29700",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mlhgphv00kclujooilpu.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "country": "France",
-    "bundle": "عامة",
-    "encryption": "ليست مكسورة"
+    "country": "Australia",
+    "bundle": "عامة"
   },
   "arenasport4": {
     "id": "XU65oDpbKQlaXXAh4gSR",
@@ -16280,5 +16279,33 @@
   "suepajtrioaf8ftw37g7": {
     "id": "suEPaJTrioaF8fTw37G7",
     "name": "suEPaJTrioaF8fTw37G7"
+  },
+  "magentasport6": {
+    "id": "gcLXenckI93noB7hPCCh",
+    "name": "MagentaSport 6",
+    "displayName": "MagentaSport 6 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788949725737_xnjn53.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "11938 H 30000",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "premiersport2": {
+    "id": "lWBvAztfPAWGwrhcRnSj",
+    "name": "Premier Sport 2",
+    "displayName": "Premier Sport 2 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/kntm6bubin7e4xoe6itt.png",
+    "satellite": "ثور",
+    "satelliteEn": "Thor 0.8W",
+    "frequency": "11977 H 30000",
+    "free": false,
+    "category": "sports",
+    "country": "Czech Republic",
+    "bundle": "ضيقة",
+    "encryption": "ليست مكسورة"
   }
 }
