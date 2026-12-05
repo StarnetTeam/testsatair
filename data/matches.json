@@ -31289,10 +31289,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795215015618_uq280p.png",
     "round": "الجولة 2",
     "stadium": "ملعب أوهورو",
-    "status": "LIVE",
+    "status": "FT",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 3,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -41045,8 +41045,8 @@
     "stadium": "ملعب الاتحاد العسكري",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 3,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
