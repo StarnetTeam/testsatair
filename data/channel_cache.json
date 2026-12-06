@@ -16307,5 +16307,19 @@
     "country": "Czech Republic",
     "bundle": "ضيقة",
     "encryption": "ليست مكسورة"
+  },
+  "beinsportshd2tr": {
+    "id": "CyhS7Sbpw5LCT5mnSkBU",
+    "frequency": "",
+    "satellite": "",
+    "name": "beIN Sports HD 2 TR",
+    "free": false,
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1789219223593_0398ed.png",
+    "satelliteEn": "",
+    "category": "sports",
+    "country": "تركيا",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }

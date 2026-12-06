@@ -38111,6 +38111,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1796526668058_ex6ktc",
+    "date": "2026-12-06",
+    "team1": "نيو إنجلاند",
+    "team2": "كولومبوس كرو",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/r9eqthwgficcx8urixiv.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/bnpwcjqnma4k5jplys4a.png",
+    "time": "02:30 ص",
+    "competition": "الدوري الأمريكي لكرة القدم",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/i8kujhjcctu2fqjuro7r.png",
+    "round": "ربع نهائي",
+    "stadium": "ملعب جيليت",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "غير مدرج",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1796255078325_mrlm25",
     "date": "2026-12-06",
     "team1": "أوساسونا",
@@ -38545,6 +38566,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1796526668104_zd18rh",
+    "date": "2026-12-06",
+    "team1": "التقدم",
+    "team2": "الميرغني",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086322407_6ibpnh.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086356220_xi3qyv.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 3",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1796410054351_rcnso1",
     "date": "2026-12-06",
     "team1": "الجرجيسي",
@@ -38556,6 +38598,27 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/uq8vonyrifensfrw1srd.png",
     "round": "الجولة 10",
     "stadium": "المركب الرياضي بجرجيس",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1796526668101_ebapah",
+    "date": "2026-12-06",
+    "team1": "الفلاح عطبرة",
+    "team2": "الأمل عطبرة",
+    "logo1": "⚽",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985492209_e4v00l.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 3",
+    "stadium": "",
     "status": "NS",
     "score": {
       "home": null,
@@ -42653,6 +42716,27 @@
         "commentator": ""
       }
     ]
+  },
+  {
+    "id": "m_1796526667984_ddt0se",
+    "date": "2026-12-06",
+    "team1": "باركواي",
+    "team2": "بارنت",
+    "logo1": "⚽",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1786552262322_l4lbip.png",
+    "time": "07:30 م",
+    "competition": "كأس الاتحاد الإنجليزي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/competitions_zbEitpGlvSE5EevmWGmS_logo.png",
+    "round": "الدور الثاني",
+    "stadium": "ملعب بوليثو بارك",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
   },
   {
     "id": "m_1796255078413_hz08ko",
