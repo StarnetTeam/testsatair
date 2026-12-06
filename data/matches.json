@@ -37536,10 +37536,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/o6dps20nupvqr9vl1eup.png",
     "round": "الجولة 15 - الذهاب",
     "stadium": "ايب لنسترا",
-    "status": "LIVE",
+    "status": "FT",
     "score": {
-      "home": 10,
-      "away": 15
+      "home": 3,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -41108,8 +41108,8 @@
     "stadium": "ملعب الاتحاد العسكري",
     "status": "LIVE",
     "score": {
-      "home": 10,
-      "away": 15
+      "home": 3,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
