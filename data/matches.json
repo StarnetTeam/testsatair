@@ -37536,10 +37536,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/o6dps20nupvqr9vl1eup.png",
     "round": "الجولة 15 - الذهاب",
     "stadium": "ايب لنسترا",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 15
     },
     "commentator": "",
     "channels": [],
@@ -38612,7 +38612,7 @@
     "date": "2026-12-06",
     "team1": "الفلاح عطبرة",
     "team2": "الأمل عطبرة",
-    "logo1": "⚽",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796530061142_eir5a7.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985492209_e4v00l.png",
     "time": "03:00 م",
     "competition": "الدوري السوداني الممتاز",
@@ -42722,7 +42722,7 @@
     "date": "2026-12-06",
     "team1": "باركواي",
     "team2": "بارنت",
-    "logo1": "⚽",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257354707_mvfp5a.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1786552262322_l4lbip.png",
     "time": "07:30 م",
     "competition": "كأس الاتحاد الإنجليزي",
@@ -42741,7 +42741,7 @@
   {
     "id": "m_1796255078413_hz08ko",
     "date": "2026-12-06",
-    "team1": "بليموث باركواي",
+    "team1": "باركواي",
     "team2": "بارنت",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257354707_mvfp5a.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1786552262322_l4lbip.png",

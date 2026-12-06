@@ -16321,5 +16321,75 @@
     "country": "تركيا",
     "bundle": "عامة",
     "encryption": "Mega Share"
+  },
+  "iceplus": {
+    "id": "FUc84MM1JHk4TD0V35lp",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة",
+    "category": "sports",
+    "name": "ICE Plus",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/xxslyamowviddu22lwxu.png",
+    "free": false,
+    "country": "مالديفز"
+  },
+  "dcwlckoofe4jslmqvkhs": {
+    "id": "DcwlCKoOfe4JsLmqvkHS",
+    "name": "DcwlCKoOfe4JsLmqvkHS"
+  },
+  "icesports": {
+    "id": "LKHfMwvqyrfpr1JTU2Tc",
+    "category": "sports",
+    "name": "Ice Sports",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dkawckhaxprg4c23uv3l.png",
+    "country": "مالديفز",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
+  },
+  "tv4sportlive4": {
+    "id": "ushDBn755ZQNO9oCQ4Os",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/spvqxbfuagpawkkflztm.png",
+    "satelliteEn": "",
+    "name": "TV4 Sport Live 4",
+    "category": "sports",
+    "country": "السويد"
+  },
+  "vsportnorway": {
+    "id": "ZBgs3omKd6cjeE4oR8aE",
+    "name": "V Sport+ Norway",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1775647300131_emp534.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "النرويج",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "flowtv": {
+    "id": "hNXq84cdxL9uJftuZwFp",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ylthncfihfvxqm8gekg5.png",
+    "free": false,
+    "category": "sports",
+    "name": "Flow TV",
+    "country": "أوروغواي",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": ""
   }
 }
