@@ -1649,18 +1649,17 @@
     "encryption": "VIP"
   },
   "canalsport": {
-    "id": "yzoZCv3miuyWsVQAX6rS",
+    "id": "VY2BXJ2bLuuDLhxQ4ABi",
     "name": "Canal+ Sport",
-    "displayName": "CANAL+ SPORT HD",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/wamuorqldvzabhoovhku.png",
-    "satellite": "هوت بيرد",
-    "satelliteEn": "Hotbird 13.0E",
-    "frequency": "11278 V 27500",
-    "free": false,
     "category": "sports",
-    "country": "Poland",
-    "bundle": "عامة",
-    "encryption": "Mega Share"
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/lglewtlukfvjqvam5v1b.png",
+    "free": false,
+    "satelliteEn": "",
+    "country": "Switzerland",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
   },
   "canallive3": {
     "id": "ClLxxfmMwTTxAEZJI4im",
@@ -16391,5 +16390,137 @@
     "frequency": "",
     "bundle": "عامة",
     "satellite": ""
+  },
+  "sportv2": {
+    "id": "z7FVTJkppa9uQUnJ83QL",
+    "country": "البرازيل",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/vtb6u7rwfyjzl10p0rla.png",
+    "category": "sports",
+    "name": "SporTV 2",
+    "bundle": "عامة",
+    "satellite": "",
+    "displayName": "",
+    "frequency": ""
+  },
+  "bv0jes70veg2tfkaxycz": {
+    "id": "BV0JEs70VEG2tfKaxYCz",
+    "name": "BV0JEs70VEG2tfKaxYCz"
+  },
+  "tgqzdnhembir3kkmc42g": {
+    "id": "tgqZDNHEMBIr3KKMC42g",
+    "name": "tgqZDNHEMBIr3KKMC42g"
+  },
+  "polsatsport3": {
+    "id": "a95xXHjXdT7nTylS4Mla",
+    "satellite": "هوت بيرد",
+    "frequency": "12284 H 27500",
+    "order": 21,
+    "name": "Polsat Sport 3",
+    "displayName": "Polsat Sport 3 HD",
+    "free": false,
+    "satelliteEn": "Hotbird 13.0E",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_a95xXHjXdT7nTylS4Mla_logo.png"
+  },
+  "onsport1": {
+    "id": "4Gu061EtuUItNepvKfWY",
+    "satellite": "",
+    "free": true,
+    "name": "ON Sport 1",
+    "frequency": "",
+    "displayName": "ON Sport",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1789315696478_rwmw79.png",
+    "satelliteEn": "",
+    "category": "sports",
+    "country": "مصر",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "bnt1": {
+    "id": "q9InBNo9PB6YuoE0E9Rj",
+    "name": "BNT 1",
+    "displayName": "BNT 1 SD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_2MLfhxFJsHgAoa9l5GeM_logo.png",
+    "satellite": "يوتل 16",
+    "satelliteEn": "Eutel 16.0E",
+    "frequency": "12537 V 13910",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "bntbg": {
+    "id": "GDKq93lFGQ8yYpAjZgDg",
+    "name": "bnt.bg",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/devfndqgwe4wcgxp0xjp.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "بلغاريا",
+    "bundle": "عامة"
+  },
+  "bntnewsapp": {
+    "id": "bjIoLnRFQjFmvfFfI1TP",
+    "name": "BNT News App",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/axd8vvnsicydfeqscnkx.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "بلغاريا",
+    "bundle": "عامة"
+  },
+  "canalsport5poland": {
+    "id": "eRstkpeZLGnZdkBroyxp",
+    "name": "Canal+ Sport 5 Poland",
+    "displayName": "CANAL+ SPORT 5 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mkuqys1rqqyartx5do3a.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "11449 H 27500",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "idyjcea818xvioylqibi": {
+    "id": "idYJcEA818XviOYlqIbI",
+    "name": "idYJcEA818XviOYlqIbI"
+  },
+  "cytavisionsports1": {
+    "id": "r172eaoqAngkegjemD3g",
+    "name": "Cytavision Sports 1",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1775645097926_oxowme.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "قبرص",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "الكاس2": {
+    "id": "3fohNScmWPziNb7zm9Jf",
+    "name": "الكأس 2",
+    "displayName": "Al Kass Two HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/g5tjyfukt9jcele95wws.png",
+    "satellite": "نايل سات",
+    "satelliteEn": "Nilesat 7.0W",
+    "frequency": "11919 H 27500",
+    "free": true,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
