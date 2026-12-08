@@ -16692,5 +16692,33 @@
     "category": "sports",
     "country": "",
     "bundle": "ضيقة"
+  },
+  "jojsport": {
+    "id": "y0U09c2Zmy5PRVQhaUnN",
+    "name": "JOJ Sport",
+    "displayName": "JOJ Sport HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1775647571209_8e3y7y.png",
+    "satellite": "استرا 23",
+    "satelliteEn": "Astra 23.5E",
+    "frequency": "12266 H 29900",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Mega Share"
+  },
+  "jojplay": {
+    "id": "lshpFasVxo0caPn1XzHL",
+    "name": "JOJ play",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1781004069433_jboe3e.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "سلوفاكيا",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
