@@ -2562,17 +2562,17 @@
     "encryption": "VIP"
   },
   "beinsportsxtra": {
-    "id": "RLwCgwwJljjTVpYSE2Oz",
-    "country": "United States",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dktkuz5zmaa95ja0o09h.png",
-    "satelliteEn": "",
-    "free": false,
+    "id": "yb0pHPZPnG1P3wrsISNV",
     "category": "sports",
     "name": "beIN SPORTS XTRA",
-    "bundle": "عامة",
-    "satellite": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/nlrv5uthtbxfnuxmpfw5.png",
+    "satelliteEn": "",
+    "free": false,
+    "country": "Canada",
+    "frequency": "",
     "displayName": "",
-    "frequency": ""
+    "satellite": "",
+    "bundle": "عامة"
   },
   "canallive7": {
     "id": "5XkYy7qCyhaKTIMAe0a1",
@@ -6496,18 +6496,18 @@
     "satellite": "هوت بيرد"
   },
   "rts2": {
-    "id": "moy3nqWr5G1W7GSbuyzS",
+    "id": "lV2XuPSHZqQIYOlbn7vX",
     "name": "RTS 2",
-    "displayName": "RTS 2",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ex3wklovqyk8i3ovp6d8.png",
-    "satellite": "إس إي إس",
-    "satelliteEn": "SES-4 22.0W",
-    "frequency": "11551 V 45000",
+    "displayName": "RTS 2 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dvliwlmqqilcpwllhaeb.png",
+    "satellite": "استرا 23",
+    "satelliteEn": "Astra 23.5E",
+    "frequency": "11914 H 30000",
     "free": false,
     "category": "entertainment",
-    "country": "Senegal",
+    "country": "Serbia",
     "bundle": "ضيقة",
-    "encryption": "VIP"
+    "encryption": "ليست مكسورة"
   },
   "tvpsport": {
     "id": "PzGRIjSpqHeMqhwD0xlK",
@@ -11281,17 +11281,18 @@
     "displayName": "Nova Sport 2 CZ HD"
   },
   "beinsports2": {
-    "id": "l11pDRDdy7NounoCjRLY",
-    "name": "beIN SPORTS 2",
-    "displayName": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ieyyjwm5oc0d7dso6s0c.png",
-    "satellite": "",
-    "satelliteEn": "",
-    "frequency": "",
+    "id": "WLoS2gGeDMHuz2JQPmTQ",
+    "name": "beIN Sports 2",
+    "displayName": "beIN Sports 2 France",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WLoS2gGeDMHuz2JQPmTQ_logo.png",
+    "satellite": "استرا 19",
+    "satelliteEn": "Astra 19.2E",
+    "frequency": "11856 V 29700",
     "free": false,
     "category": "sports",
-    "country": "Australia",
-    "bundle": "عامة"
+    "country": "France",
+    "bundle": "عامة",
+    "encryption": "ليست مكسورة"
   },
   "elevensports3poland": {
     "id": "isU2dfIH2ICKvW3oTCe7",
@@ -16522,5 +16523,174 @@
     "country": "",
     "bundle": "عامة",
     "encryption": "Mega Share"
+  },
+  "uvmrotepjopxafmgbl1d": {
+    "id": "UVmROtEPjOpxafmgBL1D",
+    "name": "UVmROtEPjOpxafmgBL1D"
+  },
+  "truesport2": {
+    "id": "NYl4fxFi6ALOUh7T30J5",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": "",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ow3tlrmt3monyw1zsd7k.png",
+    "free": false,
+    "category": "sports",
+    "name": "True Sport 2",
+    "country": "كمبوديا"
+  },
+  "opmxdgpjl5rjsd2horry": {
+    "id": "opMXDgpjl5RJSD2HorRy",
+    "name": "opMXDgpjl5RJSD2HorRy"
+  },
+  "sonyten4": {
+    "id": "CjzDXLDQM631tKPp8pHB",
+    "name": "SONY TEN 4",
+    "displayName": "SONY TEN 4 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_CjzDXLDQM631tKPp8pHB_logo.png",
+    "satellite": "الهندي 108",
+    "satelliteEn": "SES 7 108.2E",
+    "frequency": "12341 H 44920",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "ute2hp2l0wts55qmua5h": {
+    "id": "Ute2hp2L0Wts55Qmua5H",
+    "name": "Ute2hp2L0Wts55Qmua5H"
+  },
+  "vsuvjvg5ylq4kqbmgwql": {
+    "id": "VSuVJVG5ylq4kQBMgwQl",
+    "name": "VSuVJVG5ylq4kQBMgwQl"
+  },
+  "beinsportsfrench": {
+    "id": "sKF4Z8Ll4dgRRbx57FP2",
+    "name": "beIN Sports French",
+    "displayName": "beIN SPORTS FR 1",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/jttczesqf3k4rweweyih.png",
+    "satellite": "بدر 26",
+    "satelliteEn": "Badr 26.0E",
+    "frequency": "11390 V 27500",
+    "free": false,
+    "category": "sports",
+    "country": "Egypt",
+    "bundle": "عامة",
+    "encryption": "VIP"
+  },
+  "sonyten5": {
+    "id": "IMSbXV35LsqhcecRUaYA",
+    "name": "SONY TEN 5",
+    "displayName": "SONY TEN 5 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_IMSbXV35LsqhcecRUaYA_logo.png",
+    "satellite": "الهندي 108",
+    "satelliteEn": "SES 7 108.2E",
+    "frequency": "11483 H 29000",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "mtvmax": {
+    "id": "HO8De8q14QWNPrpS11O2",
+    "name": "MTV Max",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/crpylk85v9pydlfrhj7t.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "فنلندا",
+    "bundle": "عامة"
+  },
+  "viaplaysport": {
+    "id": "5IDVOyZJNQu53bQVoHM0",
+    "name": "Viaplay Sport",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1780892118746_butl0d.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "السويد",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "beinsportsfrench2": {
+    "id": "RTl7ULiWxCz7AyOMYjJs",
+    "name": "beIN Sports French 2",
+    "displayName": "beIN SPORTS FR 2",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_RTl7ULiWxCz7AyOMYjJs_logo.png",
+    "satellite": "بدر 26",
+    "satelliteEn": "Badr 26.0E",
+    "frequency": "10850 V 27500",
+    "free": false,
+    "category": "sports",
+    "country": "Egypt",
+    "bundle": "عامة",
+    "encryption": "VIP"
+  },
+  "rtssport": {
+    "id": "u67jg3tiWqLqL8LyiRiR",
+    "name": "RTS Sport",
+    "category": "sports",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ypfxstjjzslgddqcboc5.png",
+    "satelliteEn": "",
+    "country": "Switzerland",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
+  },
+  "srfplay": {
+    "id": "d6pQzDM0s8eIq8rZLgvf",
+    "category": "sports",
+    "name": "SRF Play",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_d6pQzDM0s8eIq8rZLgvf_logo.png",
+    "country": "سويسرا",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
+  },
+  "rsiplay": {
+    "id": "9RqnzgEpNgZQbAoN4Z6P",
+    "name": "RSI Play",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1782602913912_7nfrtn.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "سويسرا",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "3nmq0qwb7wagjjguipms": {
+    "id": "3NmQ0qwb7WAGjjgUipMS",
+    "name": "3NmQ0qwb7WAGjjgUipMS"
+  },
+  "turkmenistansport": {
+    "id": "mHltBkzFwIoyWKI02t8V",
+    "name": "Turkmenistan Sport",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mkxt6er0ws6fzelitl7t.png",
+    "satellite": "التركماني 52",
+    "satelliteEn": "Türkmensat 52.0E",
+    "frequency": "12303 V 27500",
+    "free": true,
+    "category": "sports",
+    "country": "",
+    "bundle": "ضيقة"
   }
 }
