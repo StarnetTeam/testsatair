@@ -49654,6 +49654,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1796768854225_csx362",
+    "date": "2026-12-09",
+    "team1": "الصباح",
+    "team2": "الأهلي طرابلس",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/feb7e647d0c74aaca308.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/2a86dc2dadd54122a1c8.png",
+    "time": "03:30 م",
+    "competition": "الدوري الليبي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ijj1ju5pedc2s4d6a3bv.png",
+    "round": "الجولة 5",
+    "stadium": "ملعب مصراتة",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1796410055137_7y0rp6",
     "date": "2026-12-09",
     "team1": "أركاداغ",
@@ -49877,7 +49898,7 @@
     "competition": "دوري أبطال الخليج",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776425297667_ll90r9.png",
     "round": "الجولة 5 - الإياب",
-    "stadium": "",
+    "stadium": "استاد سعود بن عبدالرحمن",
     "status": "NS",
     "score": {
       "home": null,
@@ -49907,7 +49928,7 @@
     "team1": "الخالدية",
     "team2": "الكويت",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vxt6fn1qyuf6kq7sxz4c.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1789513815580_3jqzmq.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796600267280_0aqoe2.png",
     "time": "06:00 م",
     "competition": "دوري أبطال آسيا 2",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/co4zzdgpmcyi63qio0nd.png",
@@ -50250,7 +50271,7 @@
     "team1": "الزوراء",
     "team2": "قطر",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/oez5onrnb1nyhwzmv9il.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1778887374608_q1p15a.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mnqutyjzq6kc3vqmjdgv.png",
     "time": "07:30 م",
     "competition": "دوري أبطال الخليج",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776425297667_ll90r9.png",
@@ -53593,10 +53614,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
     "round": "الجولة 2 - الذهاب",
     "stadium": "الملعب البلدي لبركان",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 3,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
