@@ -59950,7 +59950,7 @@
     "competition": "الدوري المصري - القسم الثاني",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1789180087706_xto1ip.png",
     "round": "الجولة 16 - الذهاب",
-    "stadium": "ستاد المصرية للاتصالات بالمعادي",
+    "stadium": "استاد كلية الشرطة",
     "status": "NS",
     "score": {
       "home": null,
@@ -62326,17 +62326,38 @@
     ]
   },
   {
-    "id": "m_1796598742967_50n5ve",
+    "id": "m_1796972056695_qjffua",
     "date": "2026-12-12",
-    "team1": "الغراف",
-    "team2": "زاخو",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mlq2fegsjuhxh8t6a8ip.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/myokcgzq0no4ourmzycz.png",
+    "team1": "النواعير",
+    "team2": "الحرية",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1791491776182_rra70e.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/wqpajkqevxvi4f9ij3qr.png",
+    "time": "01:00 م",
+    "competition": "الدوري السوري الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
+    "round": "الجولة 9 - الذهاب",
+    "stadium": "الملعب البلدي حماة",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1796598742971_ufojtl",
+    "date": "2026-12-12",
+    "team1": "ديالى",
+    "team2": "الشرطة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ixsr3tylus0nlciyek37.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/cltwhwuqwwexcncoaqqx.png",
     "time": "02:00 م",
     "competition": "الدوري العراقي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
     "round": "الجولة 17 - الذهاب",
-    "stadium": "ملعب ميسان",
+    "stadium": "استاد ديالى",
     "status": "NS",
     "score": {
       "home": null,
@@ -62522,14 +62543,49 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/as4c6h8q1xyrzoxaiigi.png",
     "round": "الجولة 21 - الذهاب",
     "stadium": "لوفتس رود",
+    "status": "FT",
+    "score": {
+      "home": 10,
+      "away": 0
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1796972056702_ohf593",
+    "date": "2026-12-12",
+    "team1": "صور",
+    "team2": "عبري",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/q7zwjjvwlc1qhesgki77.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/nuwe7lla5gqwuv22oove.png",
+    "time": "02:35 م",
+    "competition": "دوري المحترفين العماني",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/y7rwfl0jmpfe7kjmidjf.png",
+    "round": "الجولة 10 - الذهاب",
+    "stadium": "مجمع صور الرياضي",
     "status": "NS",
     "score": {
       "home": null,
       "away": null
     },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
+    "commentator": "شبيب الحبسي",
+    "channels": [
+      "عمان الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "Ht9D8oFk1WJ3m4D4krKx",
+        "name": "عمان الرياضية",
+        "displayName": "Oman TV Sport HD",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "12456 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1777392074011_eh20sc.png",
+        "commentator": "شبيب الحبسي"
+      }
+    ]
   },
   {
     "id": "m_1796598742940_dwnp61",
@@ -62595,6 +62651,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1796972056706_w5w5tc",
+    "date": "2026-12-12",
+    "team1": "صحم",
+    "team2": "النصر",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vk2qyygwqubrycdwnnzh.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/emigf8k5u7si3qlk57n7.png",
+    "time": "02:45 م",
+    "competition": "دوري المحترفين العماني",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/y7rwfl0jmpfe7kjmidjf.png",
+    "round": "الجولة 10 - الذهاب",
+    "stadium": "المجمع الشبابي بصحار",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1796598742961_wiptq9",
     "date": "2026-12-12",
     "team1": "ألانيا سبور",
@@ -62606,10 +62683,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zt6pqwkaau58xrlivib1.png",
     "round": "الجولة 15 - الذهاب",
     "stadium": "ملعب جين بارك",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -62648,10 +62725,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/qiuqxhcoch7vdksflejm.png",
     "round": "الجولة 11",
     "stadium": "استاد الملك عبدالله",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -62823,7 +62900,7 @@
     "competition": "الدوري الليبي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ijj1ju5pedc2s4d6a3bv.png",
     "round": "الجولة 7 - الذهاب",
-    "stadium": "",
+    "stadium": "ملعب السويحلي",
     "status": "NS",
     "score": {
       "home": null,
@@ -62974,17 +63051,17 @@
     ]
   },
   {
-    "id": "m_1796598742971_ufojtl",
+    "id": "m_1796598742967_50n5ve",
     "date": "2026-12-12",
-    "team1": "ديالى",
-    "team2": "الشرطة",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ixsr3tylus0nlciyek37.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/cltwhwuqwwexcncoaqqx.png",
+    "team1": "الغراف",
+    "team2": "زاخو",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mlq2fegsjuhxh8t6a8ip.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/myokcgzq0no4ourmzycz.png",
     "time": "04:15 م",
     "competition": "الدوري العراقي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
     "round": "الجولة 17 - الذهاب",
-    "stadium": "استاد ديالى",
+    "stadium": "استاد النجف الدولي",
     "status": "NS",
     "score": {
       "home": null,
@@ -63537,10 +63614,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/auvyg6boirvkh2soryc5.png",
     "round": "الجولة 18 - الإياب",
     "stadium": "تاناديس بارك",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -63600,10 +63677,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/auvyg6boirvkh2soryc5.png",
     "round": "الجولة 18 - الإياب",
     "stadium": "ملعب فالكيرك",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -63932,6 +64009,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1796972056710_m25o16",
+    "date": "2026-12-12",
+    "team1": "الشباب",
+    "team2": "المصنعة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/szqssv2ihtthmqsceph1.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787826200330_6j99rr.png",
+    "time": "05:10 م",
+    "competition": "دوري المحترفين العماني",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/y7rwfl0jmpfe7kjmidjf.png",
+    "round": "الجولة 10",
+    "stadium": "مجمع الرستاق الرياضي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1796598742877_elzcrv",
     "date": "2026-12-12",
     "team1": "فياريال",
@@ -64238,7 +64336,7 @@
     "competition": "الدوري المغربي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
     "round": "الجولة 10 - الذهاب",
-    "stadium": "",
+    "stadium": "الملعب البلدي لبرشيد",
     "status": "NS",
     "score": {
       "home": null,
@@ -64247,6 +64345,41 @@
     "commentator": "",
     "channels": [],
     "channel_details": []
+  },
+  {
+    "id": "m_1796972056699_7gukgv",
+    "date": "2026-12-12",
+    "team1": "أهلي حلب",
+    "team2": "حطين",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1792098784973_ouuzvx.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/y6fyokt1zna1tzuainuq.png",
+    "time": "06:00 م",
+    "competition": "الدوري السوري الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
+    "round": "الجولة 9 - الذهاب",
+    "stadium": "ملعب الحمدانية",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "غير مدرج",
+    "channels": [
+      "أنا سوريا"
+    ],
+    "channel_details": [
+      {
+        "id": "qSkqmJCI6fHnv6BO2lPk",
+        "name": "أنا سوريا",
+        "displayName": "Ana Sooria SD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11554 V 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1791491906425_vxc6h4.png",
+        "commentator": "غير مدرج"
+      }
+    ]
   },
   {
     "id": "m_1796598742964_s8a7fc",
@@ -64260,10 +64393,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zt6pqwkaau58xrlivib1.png",
     "round": "الجولة 15 - الذهاب",
     "stadium": "استاد رجب طيب أردوغان",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -64323,10 +64456,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/qiuqxhcoch7vdksflejm.png",
     "round": "الجولة 11",
     "stadium": "ملعب البتراء",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -64403,10 +64536,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
     "round": "الجولة 17 - الذهاب",
     "stadium": "استاد الكابتن شرار حيدر",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -64432,6 +64565,89 @@
     "commentator": "",
     "channels": [],
     "channel_details": []
+  },
+  {
+    "id": "m_1796972056565_ogttzv",
+    "date": "2026-12-12",
+    "team1": "بالميراس",
+    "team2": "صن داونز",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/cfzqb6je9lmm5qo8qb00.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/oebn62ceqkveydzllih3.png",
+    "time": "07:00 م",
+    "competition": "كأس الإنتركونتيننتال للأندية",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1796414854807_sg183j.png",
+    "round": "نصف نهائي",
+    "stadium": "استاد جاسم بن حمد",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "غير مدرج",
+    "channels": [
+      "بي إن سبورت 2",
+      "الكأس 5",
+      "beIN Sports HD 2",
+      "beIN Sports MAX 6",
+      "MáXimo 360"
+    ],
+    "channel_details": [
+      {
+        "id": "5qlyFgUKIMC3dkdMd39V",
+        "name": "بي إن سبورت 2",
+        "displayName": "beIN SPORTS 2",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_5qlyFgUKIMC3dkdMd39V_logo.png",
+        "commentator": "علي محمد علي"
+      },
+      {
+        "id": "fmua26PqpoOFebvFbN6S",
+        "name": "الكأس 5",
+        "displayName": "Al Kass Five HD",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "10770 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776090611756_dcdfzw.png",
+        "commentator": "غير مدرج"
+      },
+      {
+        "id": "9oV64e4DQpP5Y5ntYCv5",
+        "name": "beIN Sports HD 2",
+        "displayName": "beIN SPORTS 2",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "10810 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_9oV64e4DQpP5Y5ntYCv5_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "LmLASfVu0BC28A9CueHX",
+        "name": "beIN Sports MAX 6",
+        "displayName": "beIN Sports MAX 6",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12324 V 29700",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_LmLASfVu0BC28A9CueHX_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "JHBJLi2PxHVfywAsU28H",
+        "name": "MáXimo 360",
+        "displayName": "SuperSport MáXimo 360",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12130 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/bn4o1dfqxghvmytsxh5x.png",
+        "commentator": ""
+      }
+    ]
   },
   {
     "id": "m_1796598742953_q41x8c",
@@ -65909,10 +66125,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/o6dps20nupvqr9vl1eup.png",
     "round": "الجولة 16 - الذهاب",
     "stadium": "ماك 3 بارك",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -66049,10 +66265,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zt6pqwkaau58xrlivib1.png",
     "round": "الجولة 15 - الذهاب",
     "stadium": "ملعب كاظم كارابكر",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 10,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
