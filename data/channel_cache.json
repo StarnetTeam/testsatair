@@ -17465,5 +17465,61 @@
     "category": "sports",
     "name": "Benfica TV",
     "country": "البرتغال"
+  },
+  "rushsports3": {
+    "id": "ZpXh6ROyR5Pa5S9O7CnO",
+    "satellite": "",
+    "bundle": "عامة",
+    "frequency": "",
+    "displayName": "",
+    "country": "الكاريبي",
+    "category": "sports",
+    "name": "Rush Sports 3",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZpXh6ROyR5Pa5S9O7CnO_logo.jpg",
+    "free": false
+  },
+  "go3sportopen": {
+    "id": "RqqkgkflYI25cvwlzp6x",
+    "country": "دول البلطيق",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dsvgbud3lrvdkvw4gmmb.png",
+    "free": false,
+    "category": "sports",
+    "name": "Go3 Sport Open",
+    "bundle": "عامة",
+    "satellite": "",
+    "displayName": "",
+    "frequency": ""
+  },
+  "go3sport3": {
+    "id": "MGyzu4oShpcjKXQ0KWRY",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/moazptkt4sagvbaqu6ii.png",
+    "free": false,
+    "satelliteEn": "",
+    "category": "sports",
+    "name": "Go3 Sport 3",
+    "country": "دول البلطيق"
+  },
+  "tvmsport": {
+    "id": "IghQUeEKUu8MwUaqZrmd",
+    "satellite": "",
+    "bundle": "عامة",
+    "frequency": "",
+    "displayName": "",
+    "country": "مالطا",
+    "name": "TVMSport+",
+    "category": "sports",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/aqzdtthilk0ehgxcjjtr.png",
+    "satelliteEn": ""
+  },
+  "agczop7tio63ko1khpf0": {
+    "id": "agczoP7tiO63KO1khpF0",
+    "name": "agczoP7tiO63KO1khpF0"
   }
 }
