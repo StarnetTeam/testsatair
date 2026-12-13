@@ -11336,17 +11336,17 @@
     "frequency": "12032 H 27500"
   },
   "ابوظبيالرياضية2": {
-    "id": "a9hKmcsuMzE8oj1inqTC",
-    "country": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/qmw8rum6lupcdbwkxrps.png",
-    "satelliteEn": "Nilesat 7.0W",
+    "id": "kSIL4EZHE2nruQeBfYuL",
     "free": true,
+    "satelliteEn": "Badr 26.0E",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/qmw8rum6lupcdbwkxrps.png",
     "name": "أبو ظبي الرياضية 2",
     "category": "sports",
-    "bundle": "عامة",
-    "satellite": "نايل سات",
+    "country": "",
     "displayName": "Abu Dhabi Sports 2",
-    "frequency": "11411 H 30000",
+    "frequency": "11804 H 30000",
+    "bundle": "عامة",
+    "satellite": "بدر 26",
     "encryption": "Mega Share"
   },
   "112miosports2": {
@@ -17357,5 +17357,113 @@
     "frequency": "12130 V 30000",
     "bundle": "عامة",
     "satellite": "بدر 26"
+  },
+  "fanym0rn6leqhmyd4j1q": {
+    "id": "fANYM0Rn6lEqhMYd4J1q",
+    "name": "fANYM0Rn6lEqhMYd4J1q"
+  },
+  "arryadia": {
+    "id": "zbsAkhD8i0jxm9BLgIFc",
+    "name": "Arryadia",
+    "displayName": "Arryadia HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/on3am8sxbjo7yazrvq5m.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": true,
+    "category": "sports",
+    "country": "المغرب",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "tntusa": {
+    "id": "iwBsafDK6KfspdmjVzZY",
+    "name": "TNT USA",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776215591085_fhpnsr.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "الولايات المتحدة",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "trutvusa": {
+    "id": "SxuNS1Uwb8In3q3UrE6r",
+    "name": "truTV USA",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/vibkjxuee6wvhdnengsu.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "الولايات المتحدة",
+    "bundle": "عامة"
+  },
+  "westwoodonesports": {
+    "id": "X7HWXLiaGbORulKHS47n",
+    "name": "Westwood One Sports",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/vcuhyrjtenvqiew8ctms.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "الولايات المتحدة",
+    "bundle": "عامة"
+  },
+  "futboldeprimeraradio": {
+    "id": "WR616kMxcaiIKHJ6ZQ0l",
+    "name": "Futbol de Primera Radio",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/nsvjpi2jb12laxae7yem.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "الولايات المتحدة",
+    "bundle": "عامة"
+  },
+  "deportesrcnenvivo": {
+    "id": "PHzfNOD1Ka8RtE49vZCe",
+    "name": "Deportes RCN En Vivo",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dncn36b8g6ylszrdvvzt.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "كولومبيا",
+    "bundle": "عامة"
+  },
+  "polsatsport2": {
+    "id": "ZW8Ub6HZsPRpckPAWggJ",
+    "satelliteEn": "Hotbird 13.0E",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZW8Ub6HZsPRpckPAWggJ_logo.png",
+    "free": false,
+    "displayName": "Polsat Sport 2 HD",
+    "frequency": "12265 V 27500",
+    "name": "Polsat Sport 2",
+    "order": 19,
+    "satellite": "هوت بيرد"
+  },
+  "benficatv": {
+    "id": "bBarb5y4Cc9v8T7LAABN",
+    "displayName": "Benfica TV HD",
+    "frequency": "12360 H 27500",
+    "bundle": "عامة",
+    "satellite": "هيسباسات",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ciudb4ilcyq8mjk2a66l.png",
+    "free": false,
+    "satelliteEn": "Hispasat 30.0W",
+    "category": "sports",
+    "name": "Benfica TV",
+    "country": "البرتغال"
   }
 }

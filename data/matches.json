@@ -66275,6 +66275,76 @@
     "channel_details": []
   },
   {
+    "id": "m_1797111224202_ff5u85",
+    "date": "2026-12-13",
+    "team1": "المصافي",
+    "team2": "الحسين",
+    "logo1": "⚽",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ijydboc0nrtnix5g0xox.png",
+    "time": "01:00 م",
+    "competition": "كأس العراق",
+    "competitionLogo": "🏆",
+    "round": "الدور الأول",
+    "stadium": "استاد الشعب الدولي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "يوسف جميل",
+    "channels": [
+      "العراقية الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "L8u2lw11bHjGfdFYeJHG",
+        "name": "العراقية الرياضية",
+        "displayName": "Iraqia Sport HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "12563 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
+        "commentator": "يوسف جميل"
+      }
+    ]
+  },
+  {
+    "id": "m_1797111224205_rzeojm",
+    "date": "2026-12-13",
+    "team1": "الناصرية",
+    "team2": "مصافي الجنوب",
+    "logo1": "⚽",
+    "logo2": "⚽",
+    "time": "01:00 م",
+    "competition": "كأس العراق",
+    "competitionLogo": "🏆",
+    "round": "الدور الأول",
+    "stadium": "استاد الشطرة الأولمبي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "فراس الذهبي",
+    "channels": [
+      "العراقية السريانية"
+    ],
+    "channel_details": [
+      {
+        "id": "sVd3eadAboIrYSjZwPBi",
+        "name": "العراقية السريانية",
+        "displayName": "Iraqia Syriac HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "12563 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/v8k1knwmof4uvqhyeqcv.png",
+        "commentator": "فراس الذهبي"
+      }
+    ]
+  },
+  {
     "id": "m_1796972057003_k0izp9",
     "date": "2026-12-13",
     "team1": "آيندهوفن",
@@ -67462,10 +67532,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/uq8vonyrifensfrw1srd.png",
     "round": "الجولة 10",
     "stadium": "استاد هادي النيفر",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 9,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -67566,6 +67636,62 @@
         "free": false,
         "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_dSmpFI2Es2JPAIVGiLe9_logo.png",
         "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797111224302_11otco",
+    "date": "2026-12-13",
+    "team1": "هلال الساحل",
+    "team2": "دبروسة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787943564533_8paezq.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086308254_3q6omt.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 4",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1796972056930_luvhah",
+    "date": "2026-12-13",
+    "team1": "الزوراء",
+    "team2": "نوروز",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/oez5onrnb1nyhwzmv9il.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/wkk4x0ulyjcsr5gbbfuw.png",
+    "time": "03:15 م",
+    "competition": "الدوري العراقي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
+    "round": "الجولة 17 - الذهاب",
+    "stadium": "استاد الزوراء",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "علي الشمري",
+    "channels": [
+      "العراقية الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "L8u2lw11bHjGfdFYeJHG",
+        "name": "العراقية الرياضية",
+        "displayName": "Iraqia Sport HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "12563 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
+        "commentator": "علي الشمري"
       }
     ]
   },
@@ -67788,41 +67914,6 @@
     "commentator": "غير مدرج",
     "channels": [],
     "channel_details": []
-  },
-  {
-    "id": "m_1796972056927_vcczi2",
-    "date": "2026-12-13",
-    "team1": "أربيل",
-    "team2": "النفط",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/cpfdenh8tdxzs0hn6yfk.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/lkobj72l7opdswy5anu2.png",
-    "time": "04:00 م",
-    "competition": "الدوري العراقي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
-    "round": "الجولة 17 - الذهاب",
-    "stadium": "استاد فرانسوا حريري",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "علاء الزهيري",
-    "channels": [
-      "العراقية الرياضية"
-    ],
-    "channel_details": [
-      {
-        "id": "L8u2lw11bHjGfdFYeJHG",
-        "name": "العراقية الرياضية",
-        "displayName": "Iraqia Sport HD",
-        "satellite": "نايل سات",
-        "satelliteEn": "Nilesat 7.0W",
-        "frequency": "12563 H 27500",
-        "free": true,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
-        "commentator": "علاء الزهيري"
-      }
-    ]
   },
   {
     "id": "m_1796972056844_nkya6z",
@@ -69113,6 +69204,41 @@
     "channel_details": []
   },
   {
+    "id": "m_1797111224208_r0unnj",
+    "date": "2026-12-13",
+    "team1": "نفط البصرة",
+    "team2": "الجيش",
+    "logo1": "⚽",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/frdphh8r7na08kql3avo.png",
+    "time": "04:00 م",
+    "competition": "كأس العراق",
+    "competitionLogo": "🏆",
+    "round": "الدور الأول",
+    "stadium": "استاد الفيحاء",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "حسن سالم",
+    "channels": [
+      "العراقية الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "L8u2lw11bHjGfdFYeJHG",
+        "name": "العراقية الرياضية",
+        "displayName": "Iraqia Sport HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "12563 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
+        "commentator": "حسن سالم"
+      }
+    ]
+  },
+  {
     "id": "m_1796972057030_j0a55d",
     "date": "2026-12-13",
     "team1": "الصليبخات",
@@ -69433,10 +69559,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/auvyg6boirvkh2soryc5.png",
     "round": "الجولة 18 - الإياب",
     "stadium": "تاينكاستل بارك",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 9,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -69801,6 +69927,41 @@
     ]
   },
   {
+    "id": "m_1796972056927_vcczi2",
+    "date": "2026-12-13",
+    "team1": "أربيل",
+    "team2": "النفط",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/cpfdenh8tdxzs0hn6yfk.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/lkobj72l7opdswy5anu2.png",
+    "time": "05:30 م",
+    "competition": "الدوري العراقي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
+    "round": "الجولة 17 - الذهاب",
+    "stadium": "استاد فرانسوا حريري",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "علاء الزهيري",
+    "channels": [
+      "العراقية الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "L8u2lw11bHjGfdFYeJHG",
+        "name": "العراقية الرياضية",
+        "displayName": "Iraqia Sport HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "12563 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
+        "commentator": "علاء الزهيري"
+      }
+    ]
+  },
+  {
     "id": "m_1796972057069_lwl8i7",
     "date": "2026-12-13",
     "team1": "الصباح",
@@ -70148,7 +70309,7 @@
     "competition": "كأس العالم تحت 17 سنة",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795055128870_dfzrvh.png",
     "round": "النهائي",
-    "stadium": "ملاعب أكاديمية أسباير",
+    "stadium": "استاد أحمد بن علي",
     "status": "NS",
     "score": {
       "home": null,
@@ -70614,41 +70775,6 @@
         "free": false,
         "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_PJRWZDlOWmXCOR74WWQx_logo.png",
         "commentator": ""
-      }
-    ]
-  },
-  {
-    "id": "m_1796972056930_luvhah",
-    "date": "2026-12-13",
-    "team1": "الزوراء",
-    "team2": "نوروز",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/oez5onrnb1nyhwzmv9il.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/wkk4x0ulyjcsr5gbbfuw.png",
-    "time": "06:30 م",
-    "competition": "الدوري العراقي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zso3lwklcr5ezyqdnzq1.png",
-    "round": "الجولة 17 - الذهاب",
-    "stadium": "استاد الزوراء",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "علي الشمري",
-    "channels": [
-      "العراقية الرياضية"
-    ],
-    "channel_details": [
-      {
-        "id": "L8u2lw11bHjGfdFYeJHG",
-        "name": "العراقية الرياضية",
-        "displayName": "Iraqia Sport HD",
-        "satellite": "نايل سات",
-        "satelliteEn": "Nilesat 7.0W",
-        "frequency": "12563 H 27500",
-        "free": true,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
-        "commentator": "علي الشمري"
       }
     ]
   },
@@ -73830,10 +73956,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1784655620111_up0r1l.png",
     "round": "",
     "stadium": "تشيس فيلد",
-    "status": "NS",
+    "status": "FT",
     "score": {
-      "home": null,
-      "away": null
+      "home": 9,
+      "away": 0
     },
     "commentator": "",
     "channels": [],
@@ -74192,6 +74318,1767 @@
         "frequency": "11265 V 30000",
         "free": false,
         "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_dSmpFI2Es2JPAIVGiLe9_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728300_lvsb7q",
+    "date": "2026-12-14",
+    "team1": "الأهلي",
+    "team2": "الكرامة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/w7q0oitj2nvrh7jjwtyr.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ta0mz7iiuexdgkhxd98s.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوري الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
+    "round": "الجولة 10 - الذهاب",
+    "stadium": "ملعب الفيحاء - دمشق",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797016728305_ssnbad",
+    "date": "2026-12-14",
+    "team1": "الفتوة",
+    "team2": "حطين",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/rhnvbxuwlxxeibiw47bj.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/y6fyokt1zna1tzuainuq.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوري الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
+    "round": "الجولة 10 - الذهاب",
+    "stadium": "ملعب البلدي - دير الزور",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797016728302_3x84kb",
+    "date": "2026-12-14",
+    "team1": "حمص الفداء",
+    "team2": "الوحدة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/dmfwj6wzhxlpe1qrpqjj.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/plfhjnaqaatumlzeasqk.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوري الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
+    "round": "الجولة 10 - الذهاب",
+    "stadium": "ملعب خالد بن الوليد (حمص)",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797016728307_wz3akg",
+    "date": "2026-12-14",
+    "team1": "السويحلي",
+    "team2": "الشموع",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/qecifj7dbvurxkyoftro.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/85944896157b4b6fb2c1.png",
+    "time": "03:30 م",
+    "competition": "الدوري الليبي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ijj1ju5pedc2s4d6a3bv.png",
+    "round": "الجولة 7 - الذهاب",
+    "stadium": "ملعب مصراتة",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797016728292_htyvbo",
+    "date": "2026-12-14",
+    "team1": "بن عكنون",
+    "team2": "مولودية الجزائر",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vbmdjal0hqx5maddsmhh.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/qfpkwiwaqf4vtlhpxjvo.png",
+    "time": "04:00 م",
+    "competition": "الرابطة المحترفة الجزائرية الأولى",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/tmg62upkin0ym3vthnja.png",
+    "round": "الجولة 13 - الذهاب",
+    "stadium": "استاد 20 أوت 1955",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797016728294_oehdrn",
+    "date": "2026-12-14",
+    "team1": "الكويت",
+    "team2": "الفحيحيل",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1789513815580_3jqzmq.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/g0sf6p5xnrmhwhr1hzn9.png",
+    "time": "04:20 م",
+    "competition": "الدوري الكويتي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/hu97gbiwim4ntyb6x31d.png",
+    "round": "الجولة 11 - الذهاب",
+    "stadium": "استاد الصداقة والسلام",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "علي خلف الشمري",
+    "channels": [
+      "الكويت الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "TY7GsAqAbte86OxZGJ5G",
+        "name": "الكويت الرياضية",
+        "displayName": "KTV Sport HD",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "12523 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mn7qr0g6eixrtrdkejrp.png",
+        "commentator": "علي خلف الشمري"
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728263_esf70e",
+    "date": "2026-12-14",
+    "team1": "سموحة",
+    "team2": "الزمالك",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mzu6hftp6761t3loh0iq.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/dr8ku8ne6vfrscfliodg.png",
+    "time": "05:00 م",
+    "competition": "الدوري المصري",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/fms0rdawpmc6ffecb4k3.png",
+    "round": "الجولة 11",
+    "stadium": "استاد الجيش ببرج العرب",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "أيمن الكاشف",
+    "channels": [
+      "ON Sport Plus"
+    ],
+    "channel_details": [
+      {
+        "id": "QOYkNHwZAwXhO2PsSgL7",
+        "name": "ON Sport Plus",
+        "displayName": "ON Sport Plus HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11977 V 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/u1u4dtpcoufy4bn7ejlx.png",
+        "commentator": "أيمن الكاشف"
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728266_syg17n",
+    "date": "2026-12-14",
+    "team1": "نادي زد",
+    "team2": "السويس بتروجيت",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/jrkldckhvrpexvnh2qc8.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1786553608268_9n30zw.png",
+    "time": "05:00 م",
+    "competition": "الدوري المصري",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/fms0rdawpmc6ffecb4k3.png",
+    "round": "الجولة 11",
+    "stadium": "استاد المقاولون العرب",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "مؤمن حسن",
+    "channels": [
+      "ON Sport Max"
+    ],
+    "channel_details": [
+      {
+        "id": "LpC0FREB0AhssaK44oKZ",
+        "name": "ON Sport Max",
+        "displayName": "ON Sport Max HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11977 V 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/lzpfv1y9jp8ppglefjmp.png",
+        "commentator": "مؤمن حسن"
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728297_ttge6e",
+    "date": "2026-12-14",
+    "team1": "الساحل",
+    "team2": "الجهراء",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787825901552_mqc05h.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/zedddqxnssnheeenhl64.png",
+    "time": "06:35 م",
+    "competition": "الدوري الكويتي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/hu97gbiwim4ntyb6x31d.png",
+    "round": "الجولة 11 - الذهاب",
+    "stadium": "ملعب الشباب",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "بدر شداد",
+    "channels": [
+      "الكويت الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "TY7GsAqAbte86OxZGJ5G",
+        "name": "الكويت الرياضية",
+        "displayName": "KTV Sport HD",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "12523 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mn7qr0g6eixrtrdkejrp.png",
+        "commentator": "بدر شداد"
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728287_zsmrsz",
+    "date": "2026-12-14",
+    "team1": "غازي عنتاب",
+    "team2": "بشكتاش",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/bashuwqeh1pmnc0iujbf.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/wz7egwfohsiwzsldwglh.png",
+    "time": "07:00 م",
+    "competition": "الدوري التركي الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/zt6pqwkaau58xrlivib1.png",
+    "round": "الجولة 15 - الذهاب",
+    "stadium": "استاد غازي عنتاب",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "باسم الزير",
+    "channels": [
+      "بي إن سبورت 2",
+      "Sport 1",
+      "Arena 3 Premium",
+      "Arena 3 Premium",
+      "Sport TV1",
+      "Prima Sport 3",
+      "beIN Sports 1 Turkey"
+    ],
+    "channel_details": [
+      {
+        "id": "5qlyFgUKIMC3dkdMd39V",
+        "name": "بي إن سبورت 2",
+        "displayName": "beIN SPORTS 2",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_5qlyFgUKIMC3dkdMd39V_logo.png",
+        "commentator": "باسم الزير"
+      },
+      {
+        "id": "kUrAF0vJfd3sF9UlwpHM",
+        "name": "Sport 1",
+        "displayName": "Sport 1 HD",
+        "satellite": "اموس",
+        "satelliteEn": "Amos 4.0W",
+        "frequency": "11258 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_kUrAF0vJfd3sF9UlwpHM_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "0ckzlRskxKtNOZiQUAQ0",
+        "name": "Arena 3 Premium",
+        "displayName": "Arena 3 Premium Serbia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "10721 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776224462896_jhjfxy.png",
+        "commentator": ""
+      },
+      {
+        "id": "q4P8yULVV0X2he6HbALw",
+        "name": "Arena 3 Premium",
+        "displayName": "Arena 3 Premium Serbia",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12422 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_q4P8yULVV0X2he6HbALw_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "s0XpIptgqUJImCn35V7D",
+        "name": "Sport TV1",
+        "displayName": "Sport TV 1 HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12360 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_s0XpIptgqUJImCn35V7D_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "HzyzwP7a78YZimL7ghWb",
+        "name": "Prima Sport 3",
+        "displayName": "Prima Sport 3 HD",
+        "satellite": "هيلاسات 39",
+        "satelliteEn": "HellaSat 39.0E",
+        "frequency": "12290 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_HzyzwP7a78YZimL7ghWb_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "NyHtFLg6xnDnCjyyg2ES",
+        "name": "beIN Sports 1 Turkey",
+        "displayName": "beIN Sports 1 Turkey",
+        "satellite": "التركي 42",
+        "satelliteEn": "Türksat 42.0E",
+        "frequency": "12073 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_NyHtFLg6xnDnCjyyg2ES_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728280_iw0qzf",
+    "date": "2026-12-14",
+    "team1": "أتالانتا",
+    "team2": "جنوى",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1786034668139_fyexqw.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ym66lj9ulkeiimmgphhp.png",
+    "time": "07:30 م",
+    "competition": "الدوري الإيطالي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/dhrgzi8tytrvmd8cxxdo.png",
+    "round": "الجولة 15 - الذهاب",
+    "stadium": "نيو بالانس أرينا",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "أحمد خير",
+    "channels": [
+      "DAZN1 Germany",
+      "MAX Sport 3",
+      "MAX Sport 3",
+      "Arena Sport 1 Croatia",
+      "Sport 1 CZ",
+      "Sport 1 CZ",
+      "Sport 1 CZ",
+      "MagentaSport 2",
+      "Sport 3",
+      "DAZN1",
+      "Azam Sports 3 HD",
+      "Arena 2 Premium",
+      "Arena 2 Premium",
+      "Ziggo Sport",
+      "Eleven Sports 1 Poland",
+      "Eleven Sports 1 Poland",
+      "Sport TV2",
+      "Digi Sport 2 Romania",
+      "Prima Sport 2",
+      "Prima Sport 2"
+    ],
+    "channel_details": [
+      {
+        "id": "SePgjwrq14yo7al4oXJn",
+        "name": "DAZN1 Germany",
+        "displayName": "DAZN 1 Germany",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12382 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_SePgjwrq14yo7al4oXJn_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "NtDIYzpBb5oOQkWHZ9cE",
+        "name": "MAX Sport 3",
+        "displayName": "MAX Sport 3 HD",
+        "satellite": "البلغاري",
+        "satelliteEn": "Bulgariasat 1.9E",
+        "frequency": "12303 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_NtDIYzpBb5oOQkWHZ9cE_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "EkP1Unj5uGbLrcSunpX8",
+        "name": "MAX Sport 3",
+        "displayName": "MAX Sport 3 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12673 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_EkP1Unj5uGbLrcSunpX8_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "VNr2MyzQsnyFNvS5sAUs",
+        "name": "Arena Sport 1 Croatia",
+        "displayName": "Arena Sport 1 Croatia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11678 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776223154665_1s9kyv.png",
+        "commentator": ""
+      },
+      {
+        "id": "3JnhDiIX8GmP0KNJ1jZU",
+        "name": "Sport 1 CZ",
+        "displayName": "Sport 1 CZ HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12149 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_3JnhDiIX8GmP0KNJ1jZU_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "PEL1lwYx3G8AoJeGjVPv",
+        "name": "Sport 1 CZ",
+        "displayName": "Sport 1 CZ HD",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11055 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_PEL1lwYx3G8AoJeGjVPv_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "uMd3ShDLy34XMtFltQoR",
+        "name": "Sport 1 CZ",
+        "displayName": "Sport 1 CZ HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12070 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_uMd3ShDLy34XMtFltQoR_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "vgpETabZKxnpTapXcoye",
+        "name": "MagentaSport 2",
+        "displayName": "MagentaSport 2 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11938 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788949651184_rdrlr7.png",
+        "commentator": ""
+      },
+      {
+        "id": "r0mG9Cd7Tjrp4cfppnra",
+        "name": "Sport 3",
+        "displayName": "Sport 3 HD",
+        "satellite": "اموس",
+        "satelliteEn": "Amos 4.0W",
+        "frequency": "11258 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_r0mG9Cd7Tjrp4cfppnra_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "JlmAsrzjvSPL22xGakKo",
+        "name": "DAZN1",
+        "displayName": "DAZN 1 HD Italia",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11843 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787061355124_e0tejw.png",
+        "commentator": ""
+      },
+      {
+        "id": "JThEfNaAfMkgR8p9ozAM",
+        "name": "Azam Sports 3 HD",
+        "displayName": "Azam Sports 3 HD",
+        "satellite": "يوتل 7 (إفريقيا)",
+        "satelliteEn": "Eutel 7.0E",
+        "frequency": "10981 V 45000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_JThEfNaAfMkgR8p9ozAM_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "hXEmdvtLCh0OSCPAOMkf",
+        "name": "Arena 2 Premium",
+        "displayName": "Arena 2 Premium Serbia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11429 V 28330",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776224456106_o4oabu.png",
+        "commentator": ""
+      },
+      {
+        "id": "OvUmizgOmlqgzlWfw3AE",
+        "name": "Arena 2 Premium",
+        "displayName": "Arena 2 Premium Serbia",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12402 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_OvUmizgOmlqgzlWfw3AE_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "rsRoA6SiOk7wpVdMAxSL",
+        "name": "Ziggo Sport",
+        "displayName": "Ziggo Sport HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12129 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_rsRoA6SiOk7wpVdMAxSL_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "fZ4Zs0560r8CNQU7uhHJ",
+        "name": "Eleven Sports 1 Poland",
+        "displayName": "Eleven Sports 1 4K",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11117 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_fZ4Zs0560r8CNQU7uhHJ_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "WNJ6H3JVEzUwzWHvc70L",
+        "name": "Eleven Sports 1 Poland",
+        "displayName": "Eleven Sports 1 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "10796 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WNJ6H3JVEzUwzWHvc70L_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "aQvHP6tMe8wXuNp4NmNz",
+        "name": "Sport TV2",
+        "displayName": "Sport TV 2 HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12360 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_aQvHP6tMe8wXuNp4NmNz_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "ZkN2hEJ9ltPHZ1nSXhpY",
+        "name": "Digi Sport 2 Romania",
+        "displayName": "Digi Sport 2 HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "11823 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZkN2hEJ9ltPHZ1nSXhpY_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "TCie1v8gs4UaErPpwm1C",
+        "name": "Prima Sport 2",
+        "displayName": "Prima Sport 2 HD",
+        "satellite": "هيلاسات 39",
+        "satelliteEn": "HellaSat 39.0E",
+        "frequency": "12290 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_TCie1v8gs4UaErPpwm1C_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "qeaQ1mKkrAVkml8CQEfh",
+        "name": "Prima Sport 2",
+        "displayName": "Prima Sport 2 SD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12723 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_qeaQ1mKkrAVkml8CQEfh_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728271_mm7vv1",
+    "date": "2026-12-14",
+    "team1": "الأهلي",
+    "team2": "بترول أسيوط",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/z0wyowqu3zubmfz2mhuf.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/wjkkqrbscef3cdyaizrf.png",
+    "time": "08:00 م",
+    "competition": "الدوري المصري",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/fms0rdawpmc6ffecb4k3.png",
+    "round": "الجولة 11",
+    "stadium": "استاد السلام",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "محمد الكواليني",
+    "channels": [
+      "ON Sport"
+    ],
+    "channel_details": [
+      {
+        "id": "0h6StDh8681ARsY5V90y",
+        "name": "ON Sport",
+        "displayName": "ON Sport HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11977 V 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/z4dccqvifjl838oci51k.png",
+        "commentator": "محمد الكواليني"
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728269_89kfzt",
+    "date": "2026-12-14",
+    "team1": "بيراميدز",
+    "team2": "البنك الأهلي",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/d7llpt2yrvzgbqefcqtg.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/dpcpf4q7hdmvkb4brvau.png",
+    "time": "08:00 م",
+    "competition": "الدوري المصري",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/fms0rdawpmc6ffecb4k3.png",
+    "round": "الجولة 11",
+    "stadium": "استاد الدفاع الجوي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "محمد الشاذلي",
+    "channels": [
+      "ON Sport Max"
+    ],
+    "channel_details": [
+      {
+        "id": "LpC0FREB0AhssaK44oKZ",
+        "name": "ON Sport Max",
+        "displayName": "ON Sport Max HD",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11977 V 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/lzpfv1y9jp8ppglefjmp.png",
+        "commentator": "محمد الشاذلي"
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728284_k6allz",
+    "date": "2026-12-14",
+    "team1": "يوفنتوس",
+    "team2": "مونزا",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/yyvo6yrh9l3h15tdmvtk.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1784655972526_jz19me.png",
+    "time": "09:45 م",
+    "competition": "الدوري الإيطالي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/dhrgzi8tytrvmd8cxxdo.png",
+    "round": "الجولة 15 - الذهاب",
+    "stadium": "أليانز ستاديوم",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "حازم عبدالسلام",
+    "channels": [
+      "DAZN1 Germany",
+      "Arena Sport 2 Croatia",
+      "Sport 1 CZ",
+      "Sport 1 CZ",
+      "Sport 1 CZ",
+      "MagentaSport 1",
+      "Sky Sport 251",
+      "Sky Sport Calcio",
+      "Azam Sports 3 HD",
+      "Arena 2 Premium",
+      "Arena 2 Premium",
+      "Ziggo Sport 2",
+      "Polsat Sport 2",
+      "Sport TV2",
+      "Digi Sport 2 Romania",
+      "Prima Sport 2",
+      "Prima Sport 2"
+    ],
+    "channel_details": [
+      {
+        "id": "SePgjwrq14yo7al4oXJn",
+        "name": "DAZN1 Germany",
+        "displayName": "DAZN 1 Germany",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12382 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_SePgjwrq14yo7al4oXJn_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "qPJbPCFTvDzXB7gY492f",
+        "name": "Arena Sport 2 Croatia",
+        "displayName": "Arena Sport 2 Croatia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11554 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776223162499_7nph9e.png",
+        "commentator": ""
+      },
+      {
+        "id": "3JnhDiIX8GmP0KNJ1jZU",
+        "name": "Sport 1 CZ",
+        "displayName": "Sport 1 CZ HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12149 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_3JnhDiIX8GmP0KNJ1jZU_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "PEL1lwYx3G8AoJeGjVPv",
+        "name": "Sport 1 CZ",
+        "displayName": "Sport 1 CZ HD",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11055 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_PEL1lwYx3G8AoJeGjVPv_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "uMd3ShDLy34XMtFltQoR",
+        "name": "Sport 1 CZ",
+        "displayName": "Sport 1 CZ HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12070 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_uMd3ShDLy34XMtFltQoR_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "qAhVtj2y4LLLjRPUkqJg",
+        "name": "MagentaSport 1",
+        "displayName": "MagentaSport 1 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12130 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788949630607_xh3f3p.png",
+        "commentator": ""
+      },
+      {
+        "id": "zVbUZdV4QOsALaTcSaCx",
+        "name": "Sky Sport 251",
+        "displayName": "Sky Sport 251 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12073 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_zVbUZdV4QOsALaTcSaCx_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "nvTQCxwb7Hqcmu6DTcGO",
+        "name": "Sky Sport Calcio",
+        "displayName": "Sky Sport Calcio HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11958 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_nvTQCxwb7Hqcmu6DTcGO_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "JThEfNaAfMkgR8p9ozAM",
+        "name": "Azam Sports 3 HD",
+        "displayName": "Azam Sports 3 HD",
+        "satellite": "يوتل 7 (إفريقيا)",
+        "satelliteEn": "Eutel 7.0E",
+        "frequency": "10981 V 45000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_JThEfNaAfMkgR8p9ozAM_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "hXEmdvtLCh0OSCPAOMkf",
+        "name": "Arena 2 Premium",
+        "displayName": "Arena 2 Premium Serbia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11429 V 28330",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776224456106_o4oabu.png",
+        "commentator": ""
+      },
+      {
+        "id": "OvUmizgOmlqgzlWfw3AE",
+        "name": "Arena 2 Premium",
+        "displayName": "Arena 2 Premium Serbia",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12402 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_OvUmizgOmlqgzlWfw3AE_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "igTqmMuumq47JdF9jlpr",
+        "name": "Ziggo Sport 2",
+        "displayName": "Ziggo Sport 2 SD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12129 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_igTqmMuumq47JdF9jlpr_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "ZW8Ub6HZsPRpckPAWggJ",
+        "name": "Polsat Sport 2",
+        "displayName": "Polsat Sport 2 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12265 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZW8Ub6HZsPRpckPAWggJ_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "aQvHP6tMe8wXuNp4NmNz",
+        "name": "Sport TV2",
+        "displayName": "Sport TV 2 HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12360 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_aQvHP6tMe8wXuNp4NmNz_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "ZkN2hEJ9ltPHZ1nSXhpY",
+        "name": "Digi Sport 2 Romania",
+        "displayName": "Digi Sport 2 HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "11823 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZkN2hEJ9ltPHZ1nSXhpY_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "TCie1v8gs4UaErPpwm1C",
+        "name": "Prima Sport 2",
+        "displayName": "Prima Sport 2 HD",
+        "satellite": "هيلاسات 39",
+        "satelliteEn": "HellaSat 39.0E",
+        "frequency": "12290 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_TCie1v8gs4UaErPpwm1C_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "qeaQ1mKkrAVkml8CQEfh",
+        "name": "Prima Sport 2",
+        "displayName": "Prima Sport 2 SD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12723 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_qeaQ1mKkrAVkml8CQEfh_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728277_ek1jip",
+    "date": "2026-12-14",
+    "team1": "إسبانيول",
+    "team2": "سيلتا فيغو",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/kpulq0ufgqaze61trpp5.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vuprwrfvf6mdw1qmkxui.png",
+    "time": "10:00 م",
+    "competition": "الدوري الإسباني",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/kxq6veg4boxme0twxwyv.png",
+    "round": "الجولة 16 - الذهاب",
+    "stadium": "ستاد ستيج فرونت",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "عامر الخوذيري",
+    "channels": [
+      "بي إن سبورت 2",
+      "beIN Sports HD 2",
+      "DAZN LaLiga",
+      "SuperSport MáXimo 3",
+      "New World Sport3",
+      "MAX Sport 4",
+      "MAX Sport 4",
+      "Startimes Sports Premium",
+      "Nova Sport 4 CZ",
+      "MagentaSport 3 League",
+      "Premier Sports 1",
+      "Azam Sports 4 HD",
+      "Arena 3 Premium",
+      "Arena 3 Premium",
+      "Canal+ Sport",
+      "Canal+ Sport 6 Poland",
+      "DAZN2 Portugal",
+      "Digi Sport 3 Romania",
+      "Prima Sport 3",
+      "SuperSport Laliga",
+      "LaLiga TV Bar HD"
+    ],
+    "channel_details": [
+      {
+        "id": "5qlyFgUKIMC3dkdMd39V",
+        "name": "بي إن سبورت 2",
+        "displayName": "beIN SPORTS 2",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_5qlyFgUKIMC3dkdMd39V_logo.png",
+        "commentator": "عامر الخوذيري"
+      },
+      {
+        "id": "9oV64e4DQpP5Y5ntYCv5",
+        "name": "beIN Sports HD 2",
+        "displayName": "beIN SPORTS 2",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "10810 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_9oV64e4DQpP5Y5ntYCv5_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "uXZX0YikirYY4Bv1iMHr",
+        "name": "DAZN LaLiga",
+        "displayName": "DAZN LaLiga HD",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "10906 V 22000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_uXZX0YikirYY4Bv1iMHr_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "4IIf6ieNTe79xIpJy6zJ",
+        "name": "SuperSport MáXimo 3",
+        "displayName": "",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12169 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_4IIf6ieNTe79xIpJy6zJ_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "9jAZeV7BdQK6F4dm62zA",
+        "name": "New World Sport3",
+        "displayName": "New World Sport 3",
+        "satellite": "يوتل 16 (إفريقيا)",
+        "satelliteEn": " Eutel 16.0E",
+        "frequency": "12604 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mrdgcf4vftiz6owxxdvw.png",
+        "commentator": ""
+      },
+      {
+        "id": "HWxf2txp6IK8mkA4j6PU",
+        "name": "MAX Sport 4",
+        "displayName": "MAX Sport 4 HD",
+        "satellite": "البلغاري",
+        "satelliteEn": "Bulgariasat 1.9E",
+        "frequency": "12303 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_HWxf2txp6IK8mkA4j6PU_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "DXZ4t8jJVTpIS3RjTwHV",
+        "name": "MAX Sport 4",
+        "displayName": "MAX Sport 4 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12713 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_DXZ4t8jJVTpIS3RjTwHV_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "eDuOppw0IjPIEytlt8Ja",
+        "name": "Startimes Sports Premium",
+        "displayName": "",
+        "satellite": "يوتل 16 (إفريقيا)",
+        "satelliteEn": " Eutel 16.0E",
+        "frequency": "12604 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/jqta8juxanswmvm0gu61.png",
+        "commentator": ""
+      },
+      {
+        "id": "2JBOX4HFoPLRUw7oJJ2N",
+        "name": "Nova Sport 4 CZ",
+        "displayName": "Nova Sport 4 CZ HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "11934 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_2JBOX4HFoPLRUw7oJJ2N_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "cAm0oG1z6WSoKLesR9YI",
+        "name": "MagentaSport 3 League",
+        "displayName": "Magenta Sport 3 League",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11823 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788969442238_18az1o.png",
+        "commentator": ""
+      },
+      {
+        "id": "yquHGyC8mffDJngjx3sT",
+        "name": "Premier Sports 1",
+        "displayName": "Premier Sports 1 HD",
+        "satellite": "استرا 28",
+        "satelliteEn": "Astra 28.5E",
+        "frequency": "11671 H 23000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/s1vxb0m1cd86ssvetrpi.png",
+        "commentator": ""
+      },
+      {
+        "id": "X6IXFJB9wXFFuCj3VkaP",
+        "name": "Azam Sports 4 HD",
+        "displayName": "Azam Sports 4 HD",
+        "satellite": "يوتل 7 (إفريقيا)",
+        "satelliteEn": "Eutel 7.0E",
+        "frequency": "10981 V 45000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_X6IXFJB9wXFFuCj3VkaP_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "0ckzlRskxKtNOZiQUAQ0",
+        "name": "Arena 3 Premium",
+        "displayName": "Arena 3 Premium Serbia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "10721 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776224462896_jhjfxy.png",
+        "commentator": ""
+      },
+      {
+        "id": "q4P8yULVV0X2he6HbALw",
+        "name": "Arena 3 Premium",
+        "displayName": "Arena 3 Premium Serbia",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12422 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_q4P8yULVV0X2he6HbALw_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "yzoZCv3miuyWsVQAX6rS",
+        "name": "Canal+ Sport",
+        "displayName": "CANAL+ SPORT HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11278 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/wamuorqldvzabhoovhku.png",
+        "commentator": ""
+      },
+      {
+        "id": "H6GpAvVrwxwWGfUqNdUW",
+        "name": "Canal+ Sport 6 Poland",
+        "displayName": "CANAL+ SPORT 6 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11449 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787062108345_0xx6ok.png",
+        "commentator": ""
+      },
+      {
+        "id": "UrWxUQFROdsqpOLUCr8b",
+        "name": "DAZN2 Portugal",
+        "displayName": "DAZN 2 HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12399 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_UrWxUQFROdsqpOLUCr8b_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "nRLU5JQePWEZyuNLXZnp",
+        "name": "Digi Sport 3 Romania",
+        "displayName": "Digi Sport 3 HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12687 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_nRLU5JQePWEZyuNLXZnp_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "HzyzwP7a78YZimL7ghWb",
+        "name": "Prima Sport 3",
+        "displayName": "Prima Sport 3 HD",
+        "satellite": "هيلاسات 39",
+        "satelliteEn": "HellaSat 39.0E",
+        "frequency": "12290 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_HzyzwP7a78YZimL7ghWb_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "oyjMDnObu42fyjcgPWDb",
+        "name": "SuperSport Laliga",
+        "displayName": "",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12169 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mfvdokl1ude36x283bgu.png",
+        "commentator": ""
+      },
+      {
+        "id": "iuwqoAFeQJGpxUw9dNHU",
+        "name": "LaLiga TV Bar HD",
+        "displayName": "LaLiga TV Bar HD",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "10818 V 22000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_iuwqoAFeQJGpxUw9dNHU_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728275_hp9kmy",
+    "date": "2026-12-14",
+    "team1": "هال سيتي",
+    "team2": "توتنهام",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/as7itswb5oxmf1wbd2fg.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/sha6cpx4mgvhgrfqfxj0.png",
+    "time": "10:00 م",
+    "competition": "الدوري الإنجليزي الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/rxiwtqbqpfkkbq40zjsj.png",
+    "round": "الجولة 15 - الذهاب",
+    "stadium": "استاد ام كي ام",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "علي محمد علي",
+    "channels": [
+      "بي إن سبورت 1",
+      "beIN 4K",
+      "beIN Sports HD 1",
+      "beIN Sports English",
+      "beIN 4K Arabia",
+      "Canal+ Foot",
+      "Canal+ Live 1",
+      "SuperSport MaXimo 2",
+      "Sky Sport Premier League",
+      "Canal+ Sport 3 Afrique",
+      "Canal+ Sport 3 Afrique",
+      "Canal+ Sport 3 Afrique",
+      "Diema Sport 2",
+      "Arena Sport 1 Croatia",
+      "Nova Sports Prime",
+      "Canal+ Sport",
+      "Star Sports Select 1",
+      "Sky Ultra HD",
+      "Sky Sports Main Event",
+      "Sky Sports Premier League",
+      "Sport 1",
+      "Arena 1 Premium",
+      "Arena 1 Premium",
+      "Premier Sports 2",
+      "Canal+ Extra 1",
+      "DAZN1 Portugal",
+      "SuperSport Premier League",
+      "Supersport Grandstand",
+      "DAZN1 Spain",
+      "beIN Sports 3 Turkey"
+    ],
+    "channel_details": [
+      {
+        "id": "s1n4HXtS7Rq2hqahn29z",
+        "name": "بي إن سبورت 1",
+        "displayName": "beIN SPORTS 1",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_s1n4HXtS7Rq2hqahn29z_logo.png",
+        "commentator": "علي محمد علي"
+      },
+      {
+        "id": "jmj4Ms50cHHev5m5Hznc",
+        "name": "beIN 4K",
+        "displayName": "beIN 4K",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "12604 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_jmj4Ms50cHHev5m5Hznc_logo.png",
+        "commentator": "علي محمد علي"
+      },
+      {
+        "id": "TkVexiaeFe0TaEKRgZ5w",
+        "name": "beIN Sports HD 1",
+        "displayName": "beIN SPORTS 1",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "10810 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_TkVexiaeFe0TaEKRgZ5w_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "gGZtVaEZG3kqrCLf6Q93",
+        "name": "beIN Sports English",
+        "displayName": "beIN SPORTS EN 1",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "10850 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/swe3bxmz1jteho95lqzo.png",
+        "commentator": ""
+      },
+      {
+        "id": "rBoFfbLjrFAgc53dTuvY",
+        "name": "beIN 4K Arabia",
+        "displayName": "beIN 4K",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "11310 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_rBoFfbLjrFAgc53dTuvY_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "roKAkpqVg00wwae1BeT1",
+        "name": "Canal+ Foot",
+        "displayName": "CANAL+FOOT",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12012 V 29700",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_roKAkpqVg00wwae1BeT1_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "CXbUYI9D6E5FAZteXXFZ",
+        "name": "Canal+ Live 1",
+        "displayName": "CANAL+ LIVE 1",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12402 V 29700",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_CXbUYI9D6E5FAZteXXFZ_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "6ye6X9ClHs8HDmLUkW4V",
+        "name": "SuperSport MaXimo 2",
+        "displayName": "",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12169 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_6ye6X9ClHs8HDmLUkW4V_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "M2S6xGDmKUg8OM9y8Gxc",
+        "name": "Sky Sport Premier League",
+        "displayName": "Sky Sport Premier League",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12032 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_M2S6xGDmKUg8OM9y8Gxc_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "unFNfMEgW5Zlw3kitgQy",
+        "name": "Canal+ Sport 3 Afrique",
+        "displayName": "",
+        "satellite": "إس إي إس",
+        "satelliteEn": "SES-4 22.0W",
+        "frequency": "11171 V 45000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/cquuginadrnitr4fvgp6.png",
+        "commentator": ""
+      },
+      {
+        "id": "mOWRvpkoik2dM35c4J1O",
+        "name": "Canal+ Sport 3 Afrique",
+        "displayName": "",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12360 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/cquuginadrnitr4fvgp6.png",
+        "commentator": ""
+      },
+      {
+        "id": "FoseqWSNRgUPqK5dKtZl",
+        "name": "Canal+ Sport 3 Afrique",
+        "displayName": "",
+        "satellite": "يوتل 16 (إفريقيا)",
+        "satelliteEn": " Eutel 16.0E",
+        "frequency": "11637 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/cquuginadrnitr4fvgp6.png",
+        "commentator": ""
+      },
+      {
+        "id": "gvsYaW6xIQuRzyV11cmj",
+        "name": "Diema Sport 2",
+        "displayName": "Diema Sport 2 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12673 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_gvsYaW6xIQuRzyV11cmj_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "VNr2MyzQsnyFNvS5sAUs",
+        "name": "Arena Sport 1 Croatia",
+        "displayName": "Arena Sport 1 Croatia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11678 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776223154665_1s9kyv.png",
+        "commentator": ""
+      },
+      {
+        "id": "T8H55rfhY1iRKVGtgv6z",
+        "name": "Nova Sports Prime",
+        "displayName": "Nova Sports Prime HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "11804 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_T8H55rfhY1iRKVGtgv6z_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "bdKdzu6IwguBSGelu63Z",
+        "name": "Canal+ Sport",
+        "displayName": "Canal+ Sport CZ HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "11973 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hzu42qzjuymjzm5ssphs.png",
+        "commentator": ""
+      },
+      {
+        "id": "pAqkPNdL8VbXFcF7xqyo",
+        "name": "Star Sports Select 1",
+        "displayName": "Star Sports Select 1 HD",
+        "satellite": "الهندي 108",
+        "satelliteEn": "SES 7 108.2E",
+        "frequency": "11483 H 29000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_pAqkPNdL8VbXFcF7xqyo_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "TYSBRzEeoZTBOuey8O6d",
+        "name": "Sky Ultra HD",
+        "displayName": "",
+        "satellite": "استرا 28",
+        "satelliteEn": "Astra 28.5E",
+        "frequency": "12246 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_TYSBRzEeoZTBOuey8O6d_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "yAm6xs6JmqgTgrQxH5cd",
+        "name": "Sky Sports Main Event",
+        "displayName": "Sky Sports Main Event UK",
+        "satellite": "استرا 28",
+        "satelliteEn": "Astra 28.5E",
+        "frequency": "12012 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_yAm6xs6JmqgTgrQxH5cd_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "P1LoaiOAgBUw3AeiNxle",
+        "name": "Sky Sports Premier League",
+        "displayName": "Sky Sports Premier League UK",
+        "satellite": "استرا 28",
+        "satelliteEn": "Astra 28.5E",
+        "frequency": "12266 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_P1LoaiOAgBUw3AeiNxle_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "kUrAF0vJfd3sF9UlwpHM",
+        "name": "Sport 1",
+        "displayName": "Sport 1 HD",
+        "satellite": "اموس",
+        "satelliteEn": "Amos 4.0W",
+        "frequency": "11258 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_kUrAF0vJfd3sF9UlwpHM_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "wRbG25jM0PWNIyP1ve98",
+        "name": "Arena 1 Premium",
+        "displayName": "Arena 1 Premium Serbia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11366 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776224447705_0mgd73.png",
+        "commentator": ""
+      },
+      {
+        "id": "CiYGybf7fg2aOE1BKjpg",
+        "name": "Arena 1 Premium",
+        "displayName": "Arena 1 Premium Serbia",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12402 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_CiYGybf7fg2aOE1BKjpg_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "s0BQIBZedvPcwBcQJSXV",
+        "name": "Premier Sports 2",
+        "displayName": "Premier Sports 2 HD",
+        "satellite": "استرا 28",
+        "satelliteEn": "Astra 28.5E",
+        "frequency": "12188 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/t2y0qvm8mym48khkzmkd.png",
+        "commentator": ""
+      },
+      {
+        "id": "dwAXAk0YKYwhYM69otlw",
+        "name": "Canal+ Extra 1",
+        "displayName": "CANAL+ EXTRA 1 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "10719 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_dwAXAk0YKYwhYM69otlw_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "uWH4o3449nfWqr3LONNN",
+        "name": "DAZN1 Portugal",
+        "displayName": "DAZN 1 HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12399 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/eqwbvcmujwntoarwq7mm.png",
+        "commentator": ""
+      },
+      {
+        "id": "TboXgkx7OkJq46VOvOfG",
+        "name": "SuperSport Premier League",
+        "displayName": "",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12169 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/u7qytvdl1i6ud1vzvn8f.png",
+        "commentator": ""
+      },
+      {
+        "id": "1EN2mLj16qiXcb2HXA2H",
+        "name": "Supersport Grandstand",
+        "displayName": "",
+        "satellite": "إكسبرس 36 (إفريقيا)",
+        "satelliteEn": "Express 36.1E",
+        "frequency": "12341 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/r02vxkoqbmrd9b1delsx.png",
+        "commentator": ""
+      },
+      {
+        "id": "Aar0od1ZoVFSSWR3CLiu",
+        "name": "DAZN1 Spain",
+        "displayName": "DAZN 1 Spain",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "10788 V 22000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_Aar0od1ZoVFSSWR3CLiu_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "vEOEcjmZq89RvGxwnOYN",
+        "name": "beIN Sports 3 Turkey",
+        "displayName": "beIN Sports 3 Turkey",
+        "satellite": "التركي 42",
+        "satelliteEn": "Türksat 42.0E",
+        "frequency": "12073 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_vEOEcjmZq89RvGxwnOYN_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797016728289_m0mrui",
+    "date": "2026-12-14",
+    "team1": "بنفيكا",
+    "team2": "سبورتينغ براغا",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/fzulhnanlbyiwpsvotgw.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/herheggjltxcg2eynvll.png",
+    "time": "10:15 م",
+    "competition": "الدوري البرتغالي الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/rte44ycocxqheojl9zjr.png",
+    "round": "الجولة 14 - الذهاب",
+    "stadium": "ملعب النور",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [
+      "Sportdigital FUSSBALL",
+      "Kanal 1 Sport",
+      "Kanal 1 Sport",
+      "Kanal 1 Sport",
+      "beIN Sports 2",
+      "MagentaSport 3",
+      "Sport 2",
+      "Arena 4 Premium",
+      "Arena 4 Premium",
+      "Ziggo Sport",
+      "Eleven Sports 2 Poland",
+      "Benfica TV",
+      "Digi Sport 4 Romania",
+      "beIN Sports 4 Turkey"
+    ],
+    "channel_details": [
+      {
+        "id": "akKVM5zKNJWSeqREkXpP",
+        "name": "Sportdigital FUSSBALL",
+        "displayName": "Sportdigital Fussball HD",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "11186 V 22000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_akKVM5zKNJWSeqREkXpP_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "EsRaWOMcpRoZyv5tnFKw",
+        "name": "Kanal 1 Sport",
+        "displayName": "Kanal 1 Sport HD",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11471 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787189554218_3d49l4.png",
+        "commentator": ""
+      },
+      {
+        "id": "avOj8r39pfrGHeokLzRl",
+        "name": "Kanal 1 Sport",
+        "displayName": "Kanal 1 Sport HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12012 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787189554218_3d49l4.png",
+        "commentator": ""
+      },
+      {
+        "id": "Vp7goDvtI44jf4Z4aQuJ",
+        "name": "Kanal 1 Sport",
+        "displayName": "Kanal 1 Sport HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12456 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787189554218_3d49l4.png",
+        "commentator": ""
+      },
+      {
+        "id": "WLoS2gGeDMHuz2JQPmTQ",
+        "name": "beIN Sports 2",
+        "displayName": "beIN Sports 2 France",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "11856 V 29700",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WLoS2gGeDMHuz2JQPmTQ_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "tse4tvFnpbCxqx8sr6It",
+        "name": "MagentaSport 3",
+        "displayName": "MagentaSport 3 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "12169 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788949658108_egyeg7.png",
+        "commentator": ""
+      },
+      {
+        "id": "WadmQl5xI1XeX5UfDiVh",
+        "name": "Sport 2",
+        "displayName": "Sport 2 HD",
+        "satellite": "اموس",
+        "satelliteEn": "Amos 4.0W",
+        "frequency": "11258 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WadmQl5xI1XeX5UfDiVh_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "XMUb4kgv7hqZNXfBgJuU",
+        "name": "Arena 4 Premium",
+        "displayName": "Arena 4 Premium Serbia",
+        "satellite": "يوتل 16",
+        "satelliteEn": "Eutel 16.0E",
+        "frequency": "11366 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776224469124_uw4rbq.png",
+        "commentator": ""
+      },
+      {
+        "id": "nV8zrZ509ROqoFe9d13g",
+        "name": "Arena 4 Premium",
+        "displayName": "Arena 4 Premium Serbia",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12246 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_nV8zrZ509ROqoFe9d13g_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "rsRoA6SiOk7wpVdMAxSL",
+        "name": "Ziggo Sport",
+        "displayName": "Ziggo Sport HD",
+        "satellite": "استرا 23",
+        "satelliteEn": "Astra 23.5E",
+        "frequency": "12129 V 29900",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_rsRoA6SiOk7wpVdMAxSL_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "pzNw4jQRumwME6aCPDFb",
+        "name": "Eleven Sports 2 Poland",
+        "displayName": "Eleven Sports 2 HD",
+        "satellite": "هوت بيرد",
+        "satelliteEn": "Hotbird 13.0E",
+        "frequency": "10796 V 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_pzNw4jQRumwME6aCPDFb_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "bBarb5y4Cc9v8T7LAABN",
+        "name": "Benfica TV",
+        "displayName": "Benfica TV HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12360 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ciudb4ilcyq8mjk2a66l.png",
+        "commentator": ""
+      },
+      {
+        "id": "URGkrS1gjMlr3l0gwBdV",
+        "name": "Digi Sport 4 Romania",
+        "displayName": "Digi Sport 4 HD",
+        "satellite": "ثور",
+        "satelliteEn": "Thor 0.8W",
+        "frequency": "12687 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_URGkrS1gjMlr3l0gwBdV_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "PJRWZDlOWmXCOR74WWQx",
+        "name": "beIN Sports 4 Turkey",
+        "displayName": "beIN Sports 4 Turkey",
+        "satellite": "التركي 42",
+        "satelliteEn": "Türksat 42.0E",
+        "frequency": "11265 V 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_PJRWZDlOWmXCOR74WWQx_logo.png",
         "commentator": ""
       }
     ]
