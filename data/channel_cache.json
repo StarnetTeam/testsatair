@@ -10001,18 +10001,18 @@
     "country": "إسبانيا"
   },
   "sporttv": {
-    "id": "akUR1whc0Cw7sg7MKuKC",
+    "id": "fKGntG0ndg0BBMQkGUQK",
+    "name": "Sporttv",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787325622090_0j22g2.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
     "free": false,
-    "country": "Portugal",
-    "encryption": "Mega Share",
-    "satellite": "هيسباسات",
-    "name": "Sport TV+",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1785455387624_deosnc.png",
-    "displayName": "Sport TV + SD",
-    "satelliteEn": "Hispasat 30.0W",
     "category": "sports",
-    "frequency": "12399 H 27500",
-    "bundle": "عامة"
+    "country": "روسيا البيضاء",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   },
   "espn2brazil": {
     "id": "wSt5qqsi1ylRPhJoxRBC",
@@ -13026,17 +13026,18 @@
     "country": "كوسوفو"
   },
   "fox": {
-    "id": "2Y8dxvtAMycAsNx72c4A",
-    "bundle": "عامة",
-    "satellite": "",
+    "id": "bQg7LVVRg9uDNloi0fUY",
+    "name": "FOX",
     "displayName": "",
-    "frequency": "",
-    "country": "المكسيك",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1780888495161_2gvvkd.png",
+    "satellite": "",
     "satelliteEn": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/sntr6xs5uywzrjkf4ywo.png",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "name": "FOX+"
+    "country": "بنما",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   },
   "vsportpremierleague2": {
     "id": "NYWFqSUE0USJPfo0zg1o",
