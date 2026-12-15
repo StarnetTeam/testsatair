@@ -76342,6 +76342,90 @@
     ]
   },
   {
+    "id": "m_1797305849464_x1nxti",
+    "date": "2026-12-15",
+    "team1": "الأهلي مروي",
+    "team2": "الهلال كريمة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985543372_oe084d.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086338724_pdgtto.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 5",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797305849466_z37q1g",
+    "date": "2026-12-15",
+    "team1": "الزمالة",
+    "team2": "الهلال المناقل",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985469857_mccq0k.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985062624_7rlm9x.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 5",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797305849461_yea10l",
+    "date": "2026-12-15",
+    "team1": "السهم",
+    "team2": "الفلاح عطبرة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985563557_vrbzhd.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796530061142_eir5a7.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 5",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797305849459_tnvbjk",
+    "date": "2026-12-15",
+    "team1": "المريخ كوستي",
+    "team2": "المريخ الأبيض",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306331211_xjavsh.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795984996355_qlk0vy.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 5",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797016728781_o6l84y",
     "date": "2026-12-15",
     "team1": "الحزم",
@@ -76404,7 +76488,7 @@
     "team2": "الاتفاق",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vtdnnbhg1qkmdh1yldrm.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ahulkaed89eix3x7mzq8.png",
-    "time": "07:30 م",
+    "time": "07:00 م",
     "competition": "الدوري السعودي للمحترفين",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/fz0x6xxdvux0c6wnfpnh.png",
     "round": "الجولة 16 - الذهاب",
@@ -76623,7 +76707,7 @@
     "competition": "كأس إيطاليا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/competitions_epNMkVo5NXmpxSlFFl83_logo.png",
     "round": "دور الـ 16",
-    "stadium": "Stadio Renato Dall'Ara (Bologna)",
+    "stadium": "ريناتو دال آرا",
     "status": "NS",
     "score": {
       "home": null,
@@ -77166,6 +77250,48 @@
     "channel_details": []
   },
   {
+    "id": "m_1797306017122_f5elhk",
+    "date": "2026-12-16",
+    "team1": "الأمل عطبرة",
+    "team2": "الهلال الرديف",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985492209_e4v00l.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086291117_2hgtoq.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 5",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797306017126_r1f11s",
+    "date": "2026-12-16",
+    "team1": "الأمير دنقلا",
+    "team2": "الرابطة السليم",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985516289_vz4fbp.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306316439_tpdry9.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 5",
+    "stadium": "",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797016729116_legi8u",
     "date": "2026-12-16",
     "team1": "فيانينسي",
@@ -77176,7 +77302,7 @@
     "competition": "كأس البرتغال",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1775556610067_p1r8cs.png",
     "round": "دور الـ 16",
-    "stadium": "",
+    "stadium": "ملعب الدكتور خوسيه دي ماتوس",
     "status": "NS",
     "score": {
       "home": null,
@@ -77306,48 +77432,13 @@
     "channel_details": []
   },
   {
-    "id": "m_1797016729083_rl8yro",
-    "date": "2026-12-16",
-    "team1": "باريس",
-    "team2": "بالميراس/صن داونز",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/yuchexpoxgbg2wescve9.png",
-    "logo2": "⚽",
-    "time": "06:00 م",
-    "competition": "كأس الإنتركونتيننتال للأندية",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1796414854807_sg183j.png",
-    "round": "النهائي",
-    "stadium": "استاد أحمد بن علي",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "حسن العيدروس",
-    "channels": [
-      "بي إن سبورت 1"
-    ],
-    "channel_details": [
-      {
-        "id": "s1n4HXtS7Rq2hqahn29z",
-        "name": "بي إن سبورت 1",
-        "displayName": "beIN SPORTS 1",
-        "satellite": "نايل سات",
-        "satelliteEn": "Nilesat 7.0W",
-        "frequency": "11013 H 27500",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_s1n4HXtS7Rq2hqahn29z_logo.png",
-        "commentator": "حسن العيدروس"
-      }
-    ]
-  },
-  {
     "id": "m_1797016729080_ppq4bf",
     "date": "2026-12-16",
     "team1": "الفيحاء",
     "team2": "النصر",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mwsr6ho7mnk8f5uqimp0.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/khhprqduqoys7csg55gb.png",
-    "time": "07:30 م",
+    "time": "06:00 م",
     "competition": "الدوري السعودي للمحترفين",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/fz0x6xxdvux0c6wnfpnh.png",
     "round": "الجولة 16 - الذهاب",
@@ -77388,17 +77479,87 @@
     ]
   },
   {
+    "id": "m_1797016729083_rl8yro",
+    "date": "2026-12-16",
+    "team1": "باريس",
+    "team2": "بالميراس/صن داونز",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/yuchexpoxgbg2wescve9.png",
+    "logo2": "⚽",
+    "time": "06:00 م",
+    "competition": "كأس الإنتركونتيننتال للأندية",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1796414854807_sg183j.png",
+    "round": "النهائي",
+    "stadium": "استاد أحمد بن علي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "حسن العيدروس",
+    "channels": [
+      "بي إن سبورت 1"
+    ],
+    "channel_details": [
+      {
+        "id": "s1n4HXtS7Rq2hqahn29z",
+        "name": "بي إن سبورت 1",
+        "displayName": "beIN SPORTS 1",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_s1n4HXtS7Rq2hqahn29z_logo.png",
+        "commentator": "حسن العيدروس"
+      }
+    ]
+  },
+  {
+    "id": "m_1797306017055_u7q7q0",
+    "date": "2026-12-16",
+    "team1": "باريس",
+    "team2": "صن داونز",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/yuchexpoxgbg2wescve9.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/oebn62ceqkveydzllih3.png",
+    "time": "06:00 م",
+    "competition": "كأس الإنتركونتيننتال للأندية",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1796414854807_sg183j.png",
+    "round": "النهائي",
+    "stadium": "استاد أحمد بن علي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "حسن العيدروس",
+    "channels": [
+      "بي إن سبورت 1"
+    ],
+    "channel_details": [
+      {
+        "id": "s1n4HXtS7Rq2hqahn29z",
+        "name": "بي إن سبورت 1",
+        "displayName": "beIN SPORTS 1",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_s1n4HXtS7Rq2hqahn29z_logo.png",
+        "commentator": "حسن العيدروس"
+      }
+    ]
+  },
+  {
     "id": "m_1797016729127_z7qnd2",
     "date": "2026-12-16",
     "team1": "فيندندال",
     "team2": "فاينورد",
-    "logo1": "⚽",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306458107_a7tzed.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/sgxhujuhkwjsqvj7dles.png",
     "time": "07:45 م",
     "competition": "كأس هولندا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776091553705_9hytm8.png",
     "round": "الدور الثاني",
-    "stadium": "",
+    "stadium": "ملعب سبورتبارك بانهاوس",
     "status": "NS",
     "score": {
       "home": null,
@@ -77548,7 +77709,7 @@
     "competition": "كأس ملك إسبانيا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1775222737664_hfnxcd.png",
     "round": "دور الـ 32",
-    "stadium": "ملعب كامبو دي سون مالفيريت",
+    "stadium": "استاد بلدية ريوس",
     "status": "NS",
     "score": {
       "home": null,
@@ -77590,7 +77751,7 @@
     "competition": "كأس البرتغال",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1775556610067_p1r8cs.png",
     "round": "دور الـ 16",
-    "stadium": "",
+    "stadium": "ملعب دوس باريروس",
     "status": "NS",
     "score": {
       "home": null,
@@ -77605,13 +77766,13 @@
     "date": "2026-12-16",
     "team1": "هوك",
     "team2": "ألكمار",
-    "logo1": "⚽",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306444156_v1s0ts.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/dsiw96cnsm83rbmvlzvm.png",
     "time": "09:00 م",
     "competition": "كأس هولندا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776091553705_9hytm8.png",
     "round": "الدور الثاني",
-    "stadium": "",
+    "stadium": "سبورت بارك دينوك",
     "status": "NS",
     "score": {
       "home": null,
@@ -77758,12 +77919,12 @@
     "team1": "آيندهوفن",
     "team2": "فيتيسه آرنهيم",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/wwzgcoocouvkv0g3rknl.png",
-    "logo2": "⚽",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306414615_yzxtz0.png",
     "time": "10:00 م",
     "competition": "كأس هولندا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776091553705_9hytm8.png",
     "round": "الدور الثاني",
-    "stadium": "",
+    "stadium": "فيليبس",
     "status": "NS",
     "score": {
       "home": null,
@@ -77805,7 +77966,7 @@
     "competition": "كأس ملك إسبانيا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1775222737664_hfnxcd.png",
     "round": "دور الـ 32",
-    "stadium": "الملعب البلدي في ليبريخا",
+    "stadium": "إستاد نارسيس سالا",
     "status": "NS",
     "score": {
       "home": null,
@@ -78173,7 +78334,7 @@
     "competition": "كأس إيطاليا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/competitions_epNMkVo5NXmpxSlFFl83_logo.png",
     "round": "دور الـ 16",
-    "stadium": "Stadio Diego Armando Maradona",
+    "stadium": "استاد دييغو أرماندو مارادونا",
     "status": "NS",
     "score": {
       "home": null,
@@ -78328,7 +78489,7 @@
     "competition": "كأس البرتغال",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1775556610067_p1r8cs.png",
     "round": "دور الـ 16",
-    "stadium": "",
+    "stadium": "خوسيه الفالادي",
     "status": "NS",
     "score": {
       "home": null,

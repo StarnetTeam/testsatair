@@ -17561,5 +17561,60 @@
   "pkqgegrzacjqwsek5khr": {
     "id": "pKqGeGrzACJQwSek5KHr",
     "name": "pKqGeGrzACJQwSek5KHr"
+  },
+  "action24": {
+    "id": "xvuM52yrFGxYk9Yvkfur",
+    "name": "Action 24",
+    "displayName": "Action 24 SD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_xvuM52yrFGxYk9Yvkfur_logo.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "12169 H 30000",
+    "free": false,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "tvela1": {
+    "id": "JQJcy2ge696me6Kh93iu",
+    "name": "TVE La 1",
+    "displayName": "LA 1 UHD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1781281221604_cfkpi0.png",
+    "satellite": "هيسباسات",
+    "satelliteEn": "Hispasat 30.0W",
+    "frequency": "12853 V 16900",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "tv3": {
+    "id": "nhmmjOsn8QrYfmAYpTh3",
+    "name": "TV3",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1786108572666_uw6zne.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "Ghana",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "canaldeportestvc": {
+    "id": "eaSNEHKGwMoSzxULNGMe",
+    "name": "Canal Deportes TVC",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/rxcvfh3uzwlbc1ha3tfj.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "هندوراس",
+    "bundle": "عامة"
   }
 }
