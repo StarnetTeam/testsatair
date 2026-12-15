@@ -10642,18 +10642,14 @@
     "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_J8O4O52eUf3PxmcjrAQX_logo.jpg"
   },
   "mbcaction": {
-    "id": "O6j3fVYfv6Ca9cFga192",
+    "id": "Ggo2P7hYtkMUOr5aF3XZ",
+    "satellite": "نايل سات",
+    "frequency": "11471 V 27500",
     "name": "MBC Action",
-    "displayName": "MBC Action HD",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_Ggo2P7hYtkMUOr5aF3XZ_logo.png",
-    "satellite": "بدر 26",
-    "satelliteEn": "Badr 26.0E",
-    "frequency": "11270 V 27500",
     "free": true,
-    "category": "sports",
-    "country": "",
-    "bundle": "عامة",
-    "encryption": "Mega Share"
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_Ggo2P7hYtkMUOr5aF3XZ_logo.png",
+    "satelliteEn": "Nilesat 7.0W",
+    "displayName": "MBC Action HD"
   },
   "unite8sports1": {
     "id": "No85aDJQWgx10Nld0Ibd",
@@ -11087,17 +11083,17 @@
     "name": "12oTjdcA8PMQyZiAJlN5"
   },
   "beinsports1": {
-    "id": "ICvEsyu5E0OaBEujepgJ",
+    "id": "jrO7WSmFV77UDQbZR3H5",
+    "satellite": "",
+    "bundle": "عامة",
+    "frequency": "",
+    "displayName": "",
+    "country": "Monaco",
     "category": "sports",
     "name": "beIN Sports 1",
     "satelliteEn": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/vgsub08mwgawjjr4iqoq.png",
-    "free": false,
-    "country": "Australia",
-    "frequency": "",
-    "displayName": "",
-    "satellite": "",
-    "bundle": "عامة"
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/fpyn9x46evff0hgnsfot.png",
+    "free": false
   },
   "skysport1hd": {
     "id": "o4rq5AZ5t1t4FEWmBEW6",
@@ -11282,18 +11278,17 @@
     "displayName": "Nova Sport 2 CZ HD"
   },
   "beinsports2": {
-    "id": "WLoS2gGeDMHuz2JQPmTQ",
-    "name": "beIN Sports 2",
-    "displayName": "beIN Sports 2 France",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WLoS2gGeDMHuz2JQPmTQ_logo.png",
-    "satellite": "استرا 19",
-    "satelliteEn": "Astra 19.2E",
-    "frequency": "11856 V 29700",
+    "id": "l11pDRDdy7NounoCjRLY",
+    "name": "beIN SPORTS 2",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ieyyjwm5oc0d7dso6s0c.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "country": "France",
-    "bundle": "عامة",
-    "encryption": "ليست مكسورة"
+    "country": "Australia",
+    "bundle": "عامة"
   },
   "elevensports3poland": {
     "id": "isU2dfIH2ICKvW3oTCe7",
@@ -17522,5 +17517,49 @@
   "agczop7tio63ko1khpf0": {
     "id": "agczoP7tiO63KO1khpF0",
     "name": "agczoP7tiO63KO1khpF0"
+  },
+  "itv1uk": {
+    "id": "e81G4X5btqBSJIc46ZR0",
+    "name": "ITV 1 UK",
+    "displayName": "ITV 1 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/tmclxob75fisuywmoa7v.png",
+    "satellite": "استرا 28",
+    "satelliteEn": "Astra 28.5E",
+    "frequency": "11386 V 27500",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "ضيقة"
+  },
+  "itvx": {
+    "id": "MRvXVRfDEkMOSoE4WIxn",
+    "satellite": "",
+    "bundle": "عامة",
+    "frequency": "",
+    "displayName": "",
+    "country": "إنجلترا",
+    "category": "sports",
+    "name": "ITVX",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/i2zfzycwekcaonudfbpl.png"
+  },
+  "stvscotland": {
+    "id": "0exgsQnIdzGrpBYMSvkO",
+    "name": "STV Scotland",
+    "displayName": "STV HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/omfoc0bmwqmftxy1ltvi.png",
+    "satellite": "استرا 28",
+    "satelliteEn": "Astra 28.5E",
+    "frequency": "12266 H 27500",
+    "free": false,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "ليست مكسورة"
+  },
+  "pkqgegrzacjqwsek5khr": {
+    "id": "pKqGeGrzACJQwSek5KHr",
+    "name": "pKqGeGrzACJQwSek5KHr"
   }
 }
