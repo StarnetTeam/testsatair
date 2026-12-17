@@ -7192,17 +7192,17 @@
     "encryption": "Mega Share"
   },
   "spotvprime": {
-    "id": "l7B2xgZiZGlj1XJcfFBE",
+    "id": "5bDTtTcbFuHiXyRyAkqb",
     "satellite": "",
     "bundle": "عامة",
     "frequency": "",
     "displayName": "",
     "country": "كوريا الجنوبية",
+    "name": "SPOTV Prime",
     "category": "sports",
-    "name": "SPOTV Prime+",
-    "satelliteEn": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ngrb8mpqr7csm1c9w5at.png",
-    "free": false
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hi0rgpuipaggzpkbvmkv.png",
+    "satelliteEn": ""
   },
   "artsport2": {
     "id": "xvYHFf23qO0UtZT2ksk9",
@@ -17866,5 +17866,75 @@
   "ysjfwemkdgnogzdqzveh": {
     "id": "YSjFWEMkDgnOgZdqzVEH",
     "name": "YSjFWEMkDgnOgZdqzVEH"
+  },
+  "sat1osterreich": {
+    "id": "mFTBaz7rbos9LSuVLcmx",
+    "name": "Sat.1 Osterreich",
+    "displayName": "Sat.1 Osterreich HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787061053140_e60d1p.png",
+    "satellite": "استرا 19",
+    "satelliteEn": "Astra 19.2E",
+    "frequency": "11671 H 27500",
+    "free": false,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "sat1": {
+    "id": "5aGdkyxkZXzSZmKZItqB",
+    "name": "Sat.1",
+    "displayName": "Sat.1 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787060984381_3eqttf.png",
+    "satellite": "استرا 19",
+    "satelliteEn": "Astra 19.2E",
+    "frequency": "11464 H 22000",
+    "free": false,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "sat1schweiz": {
+    "id": "FSLwKfWOz9h0IVcaxWl0",
+    "name": "Sat.1 Schweiz",
+    "displayName": "Sat.1 Schweiz HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1787061118471_yuf90s.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "11862 H 29900",
+    "free": false,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "ليست مكسورة"
+  },
+  "timesportبثارضي": {
+    "id": "9vSeAM39XZrpPGebcGQT",
+    "country": "",
+    "free": true,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_9vSeAM39XZrpPGebcGQT_logo.png",
+    "satelliteEn": "DVB T2",
+    "category": "sports",
+    "name": "Time Sport (بث أرضي)",
+    "bundle": "عامة",
+    "satellite": "بث أرضي",
+    "displayName": "Time Sports HD",
+    "frequency": "UHF 32",
+    "encryption": "Mega Share"
+  },
+  "timesports": {
+    "id": "H4uTHuUkdZhrB30zYkCM",
+    "free": true,
+    "name": "Time Sports",
+    "frequency": "",
+    "satellite": "",
+    "displayName": "Time Sports HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1790111363562_lsmyrh.png",
+    "satelliteEn": "",
+    "category": "sports",
+    "country": "مصر",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
