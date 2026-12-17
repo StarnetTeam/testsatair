@@ -78916,7 +78916,7 @@
     "competition": "الدوري الكويتي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/hu97gbiwim4ntyb6x31d.png",
     "round": "الجولة 5 - الذهاب",
-    "stadium": "ملعب عبد الله الخليفة",
+    "stadium": "استاد ثامر",
     "status": "NS",
     "score": {
       "home": null,
@@ -83562,6 +83562,41 @@
     "channel_details": []
   },
   {
+    "id": "m_1797016729649_f1xnr0",
+    "date": "2026-12-18",
+    "team1": "القادسية",
+    "team2": "الساحل",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787344256600_4jhj6p.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787825901552_mqc05h.png",
+    "time": "04:25 م",
+    "competition": "الدوري الكويتي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/hu97gbiwim4ntyb6x31d.png",
+    "round": "الجولة 5 - الذهاب",
+    "stadium": "ملعب الشباب",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "طارق الملا",
+    "channels": [
+      "الكويت الرياضية"
+    ],
+    "channel_details": [
+      {
+        "id": "TY7GsAqAbte86OxZGJ5G",
+        "name": "الكويت الرياضية",
+        "displayName": "KTV Sport HD",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "12523 H 27500",
+        "free": true,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mn7qr0g6eixrtrdkejrp.png",
+        "commentator": "طارق الملا"
+      }
+    ]
+  },
+  {
     "id": "m_1797016729614_w06qbl",
     "date": "2026-12-18",
     "team1": "التعاون",
@@ -83602,41 +83637,6 @@
     "commentator": "",
     "channels": [],
     "channel_details": []
-  },
-  {
-    "id": "m_1797016729649_f1xnr0",
-    "date": "2026-12-18",
-    "team1": "القادسية",
-    "team2": "الساحل",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787344256600_4jhj6p.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787825901552_mqc05h.png",
-    "time": "05:25 م",
-    "competition": "الدوري الكويتي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/hu97gbiwim4ntyb6x31d.png",
-    "round": "الجولة 5 - الذهاب",
-    "stadium": "استاد محمد الحمد",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "طارق الملا",
-    "channels": [
-      "الكويت الرياضية"
-    ],
-    "channel_details": [
-      {
-        "id": "TY7GsAqAbte86OxZGJ5G",
-        "name": "الكويت الرياضية",
-        "displayName": "KTV Sport HD",
-        "satellite": "بدر 26",
-        "satelliteEn": "Badr 26.0E",
-        "frequency": "12523 H 27500",
-        "free": true,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mn7qr0g6eixrtrdkejrp.png",
-        "commentator": "طارق الملا"
-      }
-    ]
   },
   {
     "id": "m_1797016729639_nlamf1",
@@ -85130,6 +85130,77 @@
     ]
   },
   {
+    "id": "m_1797306017706_d3mr0j",
+    "date": "2026-12-18",
+    "team1": "أوبرلاوترباخ/إيبرباخ",
+    "team2": "ستراسبورغ",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306691424_dbikao.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/noji9dlplu2h1zd0oubf.png",
+    "time": "09:45 م",
+    "competition": "كأس فرنسا",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
+    "round": "دور الـ 64",
+    "stadium": "دو لامينو",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "باسم الزير",
+    "channels": [
+      "بي إن سبورت 3",
+      "beIN Sports HD 3",
+      "Sportdigital FUSSBALL",
+      "beIN Sports MAX 4"
+    ],
+    "channel_details": [
+      {
+        "id": "KDhNnu6UMBst15CbFnLn",
+        "name": "بي إن سبورت 3",
+        "displayName": "beIN SPORTS 3",
+        "satellite": "نايل سات",
+        "satelliteEn": "Nilesat 7.0W",
+        "frequency": "11013 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_KDhNnu6UMBst15CbFnLn_logo.png",
+        "commentator": "باسم الزير"
+      },
+      {
+        "id": "LNSITqItLescYJdsDX7t",
+        "name": "beIN Sports HD 3",
+        "displayName": "beIN SPORTS 3",
+        "satellite": "بدر 26",
+        "satelliteEn": "Badr 26.0E",
+        "frequency": "10810 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_LNSITqItLescYJdsDX7t_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "akKVM5zKNJWSeqREkXpP",
+        "name": "Sportdigital FUSSBALL",
+        "displayName": "Sportdigital Fussball HD",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "11186 V 22000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_akKVM5zKNJWSeqREkXpP_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "ZbRjEQxYyStpCrZt7x1F",
+        "name": "beIN Sports MAX 4",
+        "displayName": "beIN Sports MAX 4",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "12324 V 29700",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZbRjEQxYyStpCrZt7x1F_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
     "id": "m_1797306017693_4ne4ke",
     "date": "2026-12-18",
     "team1": "افيرون بايونييه",
@@ -85231,53 +85302,6 @@
         "frequency": "12324 V 29700",
         "free": false,
         "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_vVsffKy0Ji8gPJSDviPq_logo.png",
-        "commentator": ""
-      }
-    ]
-  },
-  {
-    "id": "m_1797306017709_la0s9t",
-    "date": "2026-12-18",
-    "team1": "بونتارلييه",
-    "team2": "سانت إتيان",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306709774_t79txa.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306573256_ofhps1.png",
-    "time": "09:45 م",
-    "competition": "كأس فرنسا",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
-    "round": "دور الـ 64",
-    "stadium": "ملعب ليو لاغرانج",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [
-      "beIN Sports French",
-      "beIN Sports 1"
-    ],
-    "channel_details": [
-      {
-        "id": "sKF4Z8Ll4dgRRbx57FP2",
-        "name": "beIN Sports French",
-        "displayName": "beIN SPORTS FR 1",
-        "satellite": "بدر 26",
-        "satelliteEn": "Badr 26.0E",
-        "frequency": "11390 V 27500",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/jttczesqf3k4rweweyih.png",
-        "commentator": ""
-      },
-      {
-        "id": "9uBz9m7Dz59qH49Q2AMX",
-        "name": "beIN Sports 1",
-        "displayName": "beIN Sports 1 France",
-        "satellite": "استرا 19",
-        "satelliteEn": "Astra 19.2E",
-        "frequency": "12168 V 29700",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_9uBz9m7Dz59qH49Q2AMX_logo.png",
         "commentator": ""
       }
     ]
@@ -85700,72 +85724,48 @@
     ]
   },
   {
-    "id": "m_1797306017706_d3mr0j",
+    "id": "m_1797306017709_la0s9t",
     "date": "2026-12-18",
-    "team1": "أوبرلاوترباخ/إيبرباخ",
-    "team2": "ستراسبورغ",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306691424_dbikao.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/noji9dlplu2h1zd0oubf.png",
+    "team1": "بونتارلييه",
+    "team2": "سانت إتيان",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306709774_t79txa.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306573256_ofhps1.png",
     "time": "10:00 م",
     "competition": "كأس فرنسا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
     "round": "دور الـ 64",
-    "stadium": "دو لامينو",
+    "stadium": "ملعب ليو لاغرانج",
     "status": "NS",
     "score": {
       "home": null,
       "away": null
     },
-    "commentator": "باسم الزير",
+    "commentator": "",
     "channels": [
-      "بي إن سبورت 3",
-      "beIN Sports HD 3",
-      "Sportdigital FUSSBALL",
-      "beIN Sports MAX 4"
+      "beIN Sports French",
+      "beIN Sports 1"
     ],
     "channel_details": [
       {
-        "id": "KDhNnu6UMBst15CbFnLn",
-        "name": "بي إن سبورت 3",
-        "displayName": "beIN SPORTS 3",
-        "satellite": "نايل سات",
-        "satelliteEn": "Nilesat 7.0W",
-        "frequency": "11013 H 27500",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_KDhNnu6UMBst15CbFnLn_logo.png",
-        "commentator": "باسم الزير"
-      },
-      {
-        "id": "LNSITqItLescYJdsDX7t",
-        "name": "beIN Sports HD 3",
-        "displayName": "beIN SPORTS 3",
+        "id": "sKF4Z8Ll4dgRRbx57FP2",
+        "name": "beIN Sports French",
+        "displayName": "beIN SPORTS FR 1",
         "satellite": "بدر 26",
         "satelliteEn": "Badr 26.0E",
-        "frequency": "10810 H 27500",
+        "frequency": "11390 V 27500",
         "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_LNSITqItLescYJdsDX7t_logo.png",
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/jttczesqf3k4rweweyih.png",
         "commentator": ""
       },
       {
-        "id": "akKVM5zKNJWSeqREkXpP",
-        "name": "Sportdigital FUSSBALL",
-        "displayName": "Sportdigital Fussball HD",
+        "id": "9uBz9m7Dz59qH49Q2AMX",
+        "name": "beIN Sports 1",
+        "displayName": "beIN Sports 1 France",
         "satellite": "استرا 19",
         "satelliteEn": "Astra 19.2E",
-        "frequency": "11186 V 22000",
+        "frequency": "12168 V 29700",
         "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_akKVM5zKNJWSeqREkXpP_logo.png",
-        "commentator": ""
-      },
-      {
-        "id": "ZbRjEQxYyStpCrZt7x1F",
-        "name": "beIN Sports MAX 4",
-        "displayName": "beIN Sports MAX 4",
-        "satellite": "استرا 19",
-        "satelliteEn": "Astra 19.2E",
-        "frequency": "12324 V 29700",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_ZbRjEQxYyStpCrZt7x1F_logo.png",
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_9uBz9m7Dz59qH49Q2AMX_logo.png",
         "commentator": ""
       }
     ]
