@@ -6497,18 +6497,18 @@
     "satellite": "هوت بيرد"
   },
   "rts2": {
-    "id": "lV2XuPSHZqQIYOlbn7vX",
+    "id": "moy3nqWr5G1W7GSbuyzS",
     "name": "RTS 2",
-    "displayName": "RTS 2 HD",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dvliwlmqqilcpwllhaeb.png",
-    "satellite": "استرا 23",
-    "satelliteEn": "Astra 23.5E",
-    "frequency": "11914 H 30000",
+    "displayName": "RTS 2",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ex3wklovqyk8i3ovp6d8.png",
+    "satellite": "إس إي إس",
+    "satelliteEn": "SES-4 22.0W",
+    "frequency": "11551 V 45000",
     "free": false,
     "category": "entertainment",
-    "country": "Serbia",
+    "country": "Senegal",
     "bundle": "ضيقة",
-    "encryption": "ليست مكسورة"
+    "encryption": "VIP"
   },
   "tvpsport": {
     "id": "PzGRIjSpqHeMqhwD0xlK",
@@ -13025,17 +13025,18 @@
     "country": "كوسوفو"
   },
   "fox": {
-    "id": "2Y8dxvtAMycAsNx72c4A",
-    "bundle": "عامة",
-    "satellite": "",
+    "id": "bQg7LVVRg9uDNloi0fUY",
+    "name": "FOX",
     "displayName": "",
-    "frequency": "",
-    "country": "المكسيك",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1780888495161_2gvvkd.png",
+    "satellite": "",
     "satelliteEn": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/sntr6xs5uywzrjkf4ywo.png",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "name": "FOX+"
+    "country": "بنما",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   },
   "vsportpremierleague2": {
     "id": "NYWFqSUE0USJPfo0zg1o",
@@ -18027,5 +18028,125 @@
     "satellite": "",
     "displayName": "",
     "frequency": ""
+  },
+  "veikkaustv": {
+    "id": "FQUQMjAK3sqOKtPsoyhp",
+    "country": "فنلندا",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_FQUQMjAK3sqOKtPsoyhp_logo.jpg",
+    "free": false,
+    "category": "entertainment",
+    "name": "VeikkausTV",
+    "bundle": "عامة",
+    "satellite": "",
+    "displayName": "",
+    "frequency": ""
+  },
+  "coalrapqx9m7ceshocjl": {
+    "id": "CoalrapQX9M7CeSHOCJL",
+    "name": "CoalrapQX9M7CeSHOCJL"
+  },
+  "الرياضيةويب": {
+    "id": "ntGR0ZXlWWCKfw1UQosf",
+    "name": "الرياضية ويب",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1789151648507_wibfye.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": true,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share",
+    "showInMatch": true
+  },
+  "espn4norte": {
+    "id": "JltidGhwUjK0qIPWCuLK",
+    "category": "sports",
+    "name": "ESPN4 Norte",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/bud8wk1xidghhnfj77fb.png",
+    "free": false,
+    "country": "أمريكا الوسطى",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
+  },
+  "winsports": {
+    "id": "BRZjj4sFXA4HoN8M08ZP",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": "",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mq10mso6nxbx18oyeabk.png",
+    "category": "sports",
+    "name": "Win Sports",
+    "country": "كولومبيا"
+  },
+  "winplay": {
+    "id": "Oig2jX9aM9DOWEtikeFV",
+    "name": "Win Play",
+    "category": "sports",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/zztsstpei2jmbmrnaypc.png",
+    "satelliteEn": "",
+    "country": "كولومبيا",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
+  },
+  "vamos3": {
+    "id": "3rs7bNc1GdPKCHom5u3f",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/tyhalhrqhpw5cm4xnyyh.png",
+    "satelliteEn": "",
+    "name": "Vamos 3",
+    "category": "sports",
+    "country": "إسبانيا"
+  },
+  "ثمانية3": {
+    "id": "Ca9l4JdAjtvKwbANENxh",
+    "name": "ثمانية 3",
+    "displayName": "Thmanyah 3 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788775821291_k4457p.png",
+    "satellite": "بدر 26",
+    "satelliteEn": "Badr 26.0E",
+    "frequency": "11919 H 27500",
+    "free": true,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "المغربيةبثارضي": {
+    "id": "PPam9BCh069Lj4BxSduO",
+    "free": true,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_PPam9BCh069Lj4BxSduO_logo.png",
+    "satelliteEn": "Badr 26.0E",
+    "displayName": "Arryadia TNT HD",
+    "frequency": "11180 V 27500",
+    "name": "المغربية (بث أرضي)",
+    "satellite": "بدر 26",
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "zrkzmuqve4xwyrza3ypm": {
+    "id": "ZRKZmuQve4xwYRZa3YpM",
+    "name": "ZRKZmuQve4xwYRZa3YpM"
+  },
+  "mrc4f5crwjp3gofwi1an": {
+    "id": "mRC4f5crwjp3GOFwI1An",
+    "name": "mRC4f5crwjp3GOFwI1An"
   }
 }

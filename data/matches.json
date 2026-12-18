@@ -83373,6 +83373,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1797615524676_31e7fd",
+    "date": "2026-12-18",
+    "team1": "الناصر",
+    "team2": "الفجر",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257811645_1wcj7z.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985604991_2xm8f9.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "استاد الخرطوم الدولي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797016729664_0v0ojr",
     "date": "2026-12-18",
     "team1": "النواعير",
@@ -83457,6 +83478,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1797615524671_12ihnu",
+    "date": "2026-12-18",
+    "team1": "حيدوب",
+    "team2": "الخرطوم",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257788890_5z86fc.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257757509_0rm8pr.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "استاد كوبر",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797306017824_hq6uuf",
     "date": "2026-12-18",
     "team1": "مريخ الخشم",
@@ -83467,7 +83509,7 @@
     "competition": "الدوري السوداني الممتاز",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
     "round": "الجولة 5",
-    "stadium": "",
+    "stadium": "استاد حلفا الجديدة",
     "status": "NS",
     "score": {
       "home": null,
@@ -83488,7 +83530,7 @@
     "competition": "الدوري السوداني الممتاز",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
     "round": "الجولة 5",
-    "stadium": "",
+    "stadium": "ملعب بورتسودان",
     "status": "NS",
     "score": {
       "home": null,
@@ -84703,27 +84745,6 @@
     ]
   },
   {
-    "id": "m_1797306017712_bq2zpp",
-    "date": "2026-12-18",
-    "team1": "الفتح الرباطي",
-    "team2": "الدفاع الجديدي",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/zj5syvjerr08yurgj6ke.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/u5yzd7ghfypsh6lfruge.png",
-    "time": "09:00 م",
-    "competition": "الدوري المغربي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
-    "round": "الجولة 11 - الذهاب",
-    "stadium": "ملعب مولاي الحسن",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
-  },
-  {
     "id": "m_1797016729646_qulhjm",
     "date": "2026-12-18",
     "team1": "تلستار",
@@ -85854,6 +85875,27 @@
     ]
   },
   {
+    "id": "m_1797306017712_bq2zpp",
+    "date": "2026-12-18",
+    "team1": "الفتح الرباطي",
+    "team2": "الدفاع الجديدي",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/zj5syvjerr08yurgj6ke.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/u5yzd7ghfypsh6lfruge.png",
+    "time": "10:00 م",
+    "competition": "الدوري المغربي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
+    "round": "الجولة 11 - الذهاب",
+    "stadium": "ملعب مولاي الحسن",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797306017709_la0s9t",
     "date": "2026-12-18",
     "team1": "بونتارلييه",
@@ -86208,17 +86250,17 @@
     ]
   },
   {
-    "id": "m_1797471151973_ugi94m",
+    "id": "m_1797615525081_cnuhlt",
     "date": "2026-12-19",
-    "team1": "ثون",
-    "team2": "كويفيلي",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1784609063561_lcrm2d.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797475519725_knbq96.png",
+    "team1": "ليه أوليس",
+    "team2": "أوين لومون",
+    "logo1": "⚽",
+    "logo2": "⚽",
     "time": "02:00 م",
     "competition": "كأس فرنسا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
     "round": "دور الـ 64",
-    "stadium": "ملعب روبير ساير",
+    "stadium": "ملعب جان مارك ساليني",
     "status": "NS",
     "score": {
       "home": null,
@@ -87446,7 +87488,7 @@
     "team1": "الوحدات",
     "team2": "الاتحاد",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ygduswkl4vsbdbqjcigx.png",
-    "logo2": "⚽",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795299761829_we972b.png",
     "time": "03:00 م",
     "competition": "كأس الأردن",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776252740015_6rsnxy.png",
@@ -87579,6 +87621,27 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/tmg62upkin0ym3vthnja.png",
     "round": "الجولة 13 - الذهاب",
     "stadium": "ملعب الدار البيضاء",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797615525118_qmdt9v",
+    "date": "2026-12-19",
+    "team1": "نجم المتلوي",
+    "team2": "البنزرتي",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/loiahyalsazevwxwilkr.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/htr2mc32r02mfvbb4afh.png",
+    "time": "03:00 م",
+    "competition": "الرابطة التونسية لكرة القدم",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/uq8vonyrifensfrw1srd.png",
+    "round": "الجولة 11",
+    "stadium": "الملعب البلدي بالمتلوي",
     "status": "NS",
     "score": {
       "home": null,
@@ -88454,6 +88517,27 @@
     ]
   },
   {
+    "id": "m_1797471151973_ugi94m",
+    "date": "2026-12-19",
+    "team1": "ثون",
+    "team2": "كويفيلي",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1784609063561_lcrm2d.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797475519725_knbq96.png",
+    "time": "04:30 م",
+    "competition": "كأس فرنسا",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
+    "round": "دور الـ 64",
+    "stadium": "ملعب روبير ساير",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797471151992_w1ajn8",
     "date": "2026-12-19",
     "team1": "ريمس",
@@ -88465,6 +88549,48 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
     "round": "دور الـ 64",
     "stadium": "أوغيست دولون",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797615525089_0nvhlj",
+    "date": "2026-12-19",
+    "team1": "سان بريفي",
+    "team2": "أورليانز",
+    "logo1": "⚽",
+    "logo2": "⚽",
+    "time": "04:30 م",
+    "competition": "كأس فرنسا",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
+    "round": "دور الـ 64",
+    "stadium": "ملعب غران كلو",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797615525093_98sa3i",
+    "date": "2026-12-19",
+    "team1": "شامبلي",
+    "team2": "ساس إبينال",
+    "logo1": "⚽",
+    "logo2": "⚽",
+    "time": "04:30 م",
+    "competition": "كأس فرنسا",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
+    "round": "دور الـ 64",
+    "stadium": "ملعب والتر لوزي",
     "status": "NS",
     "score": {
       "home": null,
@@ -88626,27 +88752,6 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/weuhw1tgk9ig49giomqd.png",
     "round": "دور الـ 64",
     "stadium": "دي لا موسون",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
-  },
-  {
-    "id": "m_1797471152018_3uppqf",
-    "date": "2026-12-19",
-    "team1": "إتحاد طنجة",
-    "team2": "إتحاد تواركة",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1776698601966_7unghs.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/kfla74uda9zk6oflqvmd.png",
-    "time": "05:00 م",
-    "competition": "الدوري المغربي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
-    "round": "الجولة 11 - الذهاب",
-    "stadium": "ملعب طنجة الكبير",
     "status": "NS",
     "score": {
       "home": null,
@@ -90095,6 +90200,27 @@
     ]
   },
   {
+    "id": "m_1797471152018_3uppqf",
+    "date": "2026-12-19",
+    "team1": "إتحاد طنجة",
+    "team2": "إتحاد تواركة",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1776698601966_7unghs.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/kfla74uda9zk6oflqvmd.png",
+    "time": "06:00 م",
+    "competition": "الدوري المغربي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
+    "round": "الجولة 11 - الذهاب",
+    "stadium": "ملعب طنجة الكبير",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797471151931_oakhxm",
     "date": "2026-12-19",
     "team1": "الإفريقي",
@@ -90189,10 +90315,10 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776252740015_6rsnxy.png",
     "round": "ربع نهائي",
     "stadium": "استاد عمّان الدولي",
-    "status": "NS",
+    "status": "LIVE",
     "score": {
-      "home": null,
-      "away": null
+      "home": 2,
+      "away": 30
     },
     "commentator": "",
     "channels": [],
@@ -90324,6 +90450,65 @@
         "frequency": "UHF 32",
         "free": true,
         "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_9vSeAM39XZrpPGebcGQT_logo.png",
+        "commentator": ""
+      }
+    ]
+  },
+  {
+    "id": "m_1797471151922_llnt7l",
+    "date": "2026-12-19",
+    "team1": "القادسية",
+    "team2": "الأهلي",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/llystjz1ahdkxqgnnbxk.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vtdnnbhg1qkmdh1yldrm.png",
+    "time": "06:00 م",
+    "competition": "كأس السوبر السعودي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1797546081273_nux60u.png",
+    "round": "نصف نهائي",
+    "stadium": "استاد جابر الأحمد الدولي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [
+      "Sportdigital FUSSBALL",
+      "New World Sport1",
+      "Sport TV3"
+    ],
+    "channel_details": [
+      {
+        "id": "akKVM5zKNJWSeqREkXpP",
+        "name": "Sportdigital FUSSBALL",
+        "displayName": "Sportdigital Fussball HD",
+        "satellite": "استرا 19",
+        "satelliteEn": "Astra 19.2E",
+        "frequency": "11186 V 22000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_akKVM5zKNJWSeqREkXpP_logo.png",
+        "commentator": ""
+      },
+      {
+        "id": "A25KCKvBJQGGC5UuPgdd",
+        "name": "New World Sport1",
+        "displayName": "New World Sport 1",
+        "satellite": "يوتل 16 (إفريقيا)",
+        "satelliteEn": " Eutel 16.0E",
+        "frequency": "12562 H 30000",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/xfnoljuqgdblbfgajjcx.png",
+        "commentator": ""
+      },
+      {
+        "id": "xDPuo4LP2zGeITdTjI6G",
+        "name": "Sport TV3",
+        "displayName": "Sport TV 3 HD",
+        "satellite": "هيسباسات",
+        "satelliteEn": "Hispasat 30.0W",
+        "frequency": "12360 H 27500",
+        "free": false,
+        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_xDPuo4LP2zGeITdTjI6G_logo.png",
         "commentator": ""
       }
     ]
@@ -90583,65 +90768,6 @@
         "free": true,
         "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hlrpurd0fgfzjcbbjdsm.png",
         "commentator": "رعد ناهي"
-      }
-    ]
-  },
-  {
-    "id": "m_1797471151922_llnt7l",
-    "date": "2026-12-19",
-    "team1": "القادسية",
-    "team2": "الأهلي",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/llystjz1ahdkxqgnnbxk.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/vtdnnbhg1qkmdh1yldrm.png",
-    "time": "07:00 م",
-    "competition": "كأس السوبر السعودي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1797546081273_nux60u.png",
-    "round": "نصف نهائي",
-    "stadium": "استاد جابر الأحمد الدولي",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [
-      "Sportdigital FUSSBALL",
-      "New World Sport1",
-      "Sport TV3"
-    ],
-    "channel_details": [
-      {
-        "id": "akKVM5zKNJWSeqREkXpP",
-        "name": "Sportdigital FUSSBALL",
-        "displayName": "Sportdigital Fussball HD",
-        "satellite": "استرا 19",
-        "satelliteEn": "Astra 19.2E",
-        "frequency": "11186 V 22000",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_akKVM5zKNJWSeqREkXpP_logo.png",
-        "commentator": ""
-      },
-      {
-        "id": "A25KCKvBJQGGC5UuPgdd",
-        "name": "New World Sport1",
-        "displayName": "New World Sport 1",
-        "satellite": "يوتل 16 (إفريقيا)",
-        "satelliteEn": " Eutel 16.0E",
-        "frequency": "12562 H 30000",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/xfnoljuqgdblbfgajjcx.png",
-        "commentator": ""
-      },
-      {
-        "id": "xDPuo4LP2zGeITdTjI6G",
-        "name": "Sport TV3",
-        "displayName": "Sport TV 3 HD",
-        "satellite": "هيسباسات",
-        "satelliteEn": "Hispasat 30.0W",
-        "frequency": "12360 H 27500",
-        "free": false,
-        "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_xDPuo4LP2zGeITdTjI6G_logo.png",
-        "commentator": ""
       }
     ]
   },
