@@ -18293,5 +18293,50 @@
   "mrzf9hqbbpsqenl1soev": {
     "id": "mrZf9hQbbpSQEnL1SOEv",
     "name": "mrZf9hQbbpSQEnL1SOEv"
+  },
+  "عمانمباشر": {
+    "id": "A1GDQwDZuvBqtepqywFd",
+    "free": true,
+    "frequency": "12130 V 27500",
+    "satellite": "نايل سات",
+    "name": "عمان مباشر",
+    "displayName": "Oman TV Mubashir HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1792812718614_14l59c.png",
+    "satelliteEn": "Nilesat 7.0W",
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "mbc1": {
+    "id": "lKPTiPyOq5J4IvAdZ2H6",
+    "name": "MBC 1",
+    "displayName": "MBC",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1778228681933_8pg2i4.png",
+    "satellite": "بدر 26",
+    "satelliteEn": "Badr 26.0E",
+    "frequency": "11270 V 27500",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "xb4eqs6ro6xgujjcqcnu": {
+    "id": "xB4EqS6ro6XgUJJCQcnu",
+    "name": "xB4EqS6ro6XgUJJCQcnu"
+  },
+  "entv": {
+    "id": "vNJ6Zu2c8fZKd0YazP8z",
+    "name": "ENTV",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/fmkpq7yvxsji5kcwub27.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": true,
+    "category": "sports",
+    "country": "الجزائر",
+    "bundle": "عامة"
   }
 }
