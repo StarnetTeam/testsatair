@@ -11282,17 +11282,18 @@
     "displayName": "Nova Sport 2 CZ HD"
   },
   "beinsports2": {
-    "id": "l11pDRDdy7NounoCjRLY",
-    "name": "beIN SPORTS 2",
-    "displayName": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ieyyjwm5oc0d7dso6s0c.png",
-    "satellite": "",
-    "satelliteEn": "",
-    "frequency": "",
+    "id": "WLoS2gGeDMHuz2JQPmTQ",
+    "name": "beIN Sports 2",
+    "displayName": "beIN Sports 2 France",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WLoS2gGeDMHuz2JQPmTQ_logo.png",
+    "satellite": "استرا 19",
+    "satelliteEn": "Astra 19.2E",
+    "frequency": "11856 V 29700",
     "free": false,
     "category": "sports",
-    "country": "Australia",
-    "bundle": "عامة"
+    "country": "France",
+    "bundle": "عامة",
+    "encryption": "ليست مكسورة"
   },
   "elevensports3poland": {
     "id": "isU2dfIH2ICKvW3oTCe7",
