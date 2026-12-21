@@ -18338,5 +18338,19 @@
     "category": "sports",
     "country": "الجزائر",
     "bundle": "عامة"
+  },
+  "atv": {
+    "id": "6xs46kEkuQLWM0uDflvR",
+    "name": "atv",
+    "displayName": "atv HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1776784560950_9za1pv.png",
+    "satellite": "التركي 42",
+    "satelliteEn": "Türksat 42.0E",
+    "frequency": "12054 H",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }

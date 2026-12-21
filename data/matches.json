@@ -102980,6 +102980,27 @@
     "channel_details": []
   },
   {
+    "id": "m_1797878528419_ii8clz",
+    "date": "2026-12-22",
+    "team1": "الهلال الرديف",
+    "team2": "الرابطة السليم",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086291117_2hgtoq.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306316439_tpdry9.png",
+    "time": "03:00 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "ملعب كريمة",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
     "id": "m_1797808562702_1syu1b",
     "date": "2026-12-22",
     "team1": "بورتسودان",
@@ -103242,6 +103263,27 @@
       "away": null
     },
     "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797878528404_j8w7ta",
+    "date": "2026-12-22",
+    "team1": "أهلي حلب",
+    "team2": "تشرين",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1792098784973_ouuzvx.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/ogvgigy33zhcuepcxdtl.png",
+    "time": "06:00 م",
+    "competition": "الدوري السوري الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
+    "round": "الجولة 2",
+    "stadium": "ملعب الحمدانية",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "مصطفى محمد",
     "channels": [],
     "channel_details": []
   },
