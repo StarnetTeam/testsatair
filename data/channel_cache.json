@@ -11336,17 +11336,17 @@
     "frequency": "12032 H 27500"
   },
   "ابوظبيالرياضية2": {
-    "id": "kSIL4EZHE2nruQeBfYuL",
-    "free": true,
-    "satelliteEn": "Badr 26.0E",
+    "id": "a9hKmcsuMzE8oj1inqTC",
+    "country": "",
     "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/qmw8rum6lupcdbwkxrps.png",
+    "satelliteEn": "Nilesat 7.0W",
+    "free": true,
     "name": "أبو ظبي الرياضية 2",
     "category": "sports",
-    "country": "",
-    "displayName": "Abu Dhabi Sports 2",
-    "frequency": "11804 H 30000",
     "bundle": "عامة",
-    "satellite": "بدر 26",
+    "satellite": "نايل سات",
+    "displayName": "Abu Dhabi Sports 2",
+    "frequency": "11411 H 30000",
     "encryption": "Mega Share"
   },
   "112miosports2": {
@@ -11486,17 +11486,17 @@
     "encryption": "ليست مكسورة"
   },
   "الكويتالرياضية": {
-    "id": "TY7GsAqAbte86OxZGJ5G",
+    "id": "j1khFCY8nifZtYzAmUQC",
+    "satellite": "نايل سات",
+    "bundle": "عامة",
+    "frequency": "11054 V 27500",
+    "displayName": "KTV Sport HD",
     "country": "",
-    "satelliteEn": "Badr 26.0E",
-    "free": true,
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mn7qr0g6eixrtrdkejrp.png",
     "category": "sports",
     "name": "الكويت الرياضية",
-    "bundle": "عامة",
-    "satellite": "بدر 26",
-    "displayName": "KTV Sport HD",
-    "frequency": "12523 H 27500",
+    "satelliteEn": "Nilesat 7.0W",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/mn7qr0g6eixrtrdkejrp.png",
+    "free": true,
     "encryption": "Mega Share"
   },
   "vixmexico": {
