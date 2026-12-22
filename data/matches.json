@@ -102980,48 +102980,6 @@
     "channel_details": []
   },
   {
-    "id": "m_1797878528419_ii8clz",
-    "date": "2026-12-22",
-    "team1": "الهلال الرديف",
-    "team2": "الرابطة السليم",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086291117_2hgtoq.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306316439_tpdry9.png",
-    "time": "03:00 م",
-    "competition": "الدوري السوداني الممتاز",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
-    "round": "الجولة 6",
-    "stadium": "ملعب كريمة",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
-  },
-  {
-    "id": "m_1797808562702_1syu1b",
-    "date": "2026-12-22",
-    "team1": "بورتسودان",
-    "team2": "القضارف",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306356439_p263h1.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306371627_ps8m5o.png",
-    "time": "03:00 م",
-    "competition": "الدوري السوداني الممتاز",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
-    "round": "الجولة 6",
-    "stadium": "ملعب بورتسودان",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
-  },
-  {
     "id": "m_1797471152830_xm40ds",
     "date": "2026-12-22",
     "team1": "تشرين",
@@ -103033,27 +102991,6 @@
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/na976x4lpccr311lhwpu.png",
     "round": "الجولة 12 - الذهاب",
     "stadium": "ملعب اللاذقية البلدي",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
-  },
-  {
-    "id": "m_1797808562706_1iel1i",
-    "date": "2026-12-22",
-    "team1": "دبروسة",
-    "team2": "الميرغني",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086308254_3q6omt.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086356220_xi3qyv.png",
-    "time": "03:00 م",
-    "competition": "الدوري السوداني الممتاز",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
-    "round": "الجولة 6",
-    "stadium": "استاد حلفا الجديدة",
     "status": "NS",
     "score": {
       "home": null,
@@ -103097,6 +103034,111 @@
         "commentator": "سهيل جعبوب"
       }
     ]
+  },
+  {
+    "id": "m_1797961951208_85wd7l",
+    "date": "2026-12-22",
+    "team1": "الخرطوم",
+    "team2": "المريخ",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257757509_0rm8pr.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1787944587614_rt3iif.png",
+    "time": "03:15 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "استاد الخرطوم الدولي",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797961951214_gkvyop",
+    "date": "2026-12-22",
+    "team1": "الفجر",
+    "team2": "حيدوب",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1795985604991_2xm8f9.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796257788890_5z86fc.png",
+    "time": "03:15 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "استاد كوبر",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797878528419_ii8clz",
+    "date": "2026-12-22",
+    "team1": "الهلال الرديف",
+    "team2": "الرابطة السليم",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086291117_2hgtoq.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306316439_tpdry9.png",
+    "time": "03:15 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "ملعب كريمة",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797808562702_1syu1b",
+    "date": "2026-12-22",
+    "team1": "بورتسودان",
+    "team2": "القضارف",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306356439_p263h1.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1797306371627_ps8m5o.png",
+    "time": "03:15 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "ملعب بورتسودان",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
+  },
+  {
+    "id": "m_1797808562706_1iel1i",
+    "date": "2026-12-22",
+    "team1": "دبروسة",
+    "team2": "الميرغني",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086308254_3q6omt.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/teams/1796086356220_xi3qyv.png",
+    "time": "03:15 م",
+    "competition": "الدوري السوداني الممتاز",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1795984877254_yslwwg.png",
+    "round": "الجولة 6",
+    "stadium": "استاد حلفا الجديدة",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
   },
   {
     "id": "m_1797471152804_nmj554",
@@ -104687,7 +104729,7 @@
     "competition": "كأس تركيا",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/1776252776860_qb5xr4.png",
     "round": "الدور الخامس",
-    "stadium": "",
+    "stadium": "استاد بانديرما 17 سبتمبر",
     "status": "NS",
     "score": {
       "home": null,

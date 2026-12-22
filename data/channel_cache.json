@@ -18352,5 +18352,23 @@
     "country": "",
     "bundle": "عامة",
     "encryption": "Mega Share"
+  },
+  "ahaber": {
+    "id": "0W4gFKl3ruW4LiJS8Ox3",
+    "satellite": "التركي 42",
+    "frequency": "11833 V 7500",
+    "name": "a Haber",
+    "free": true,
+    "displayName": "A Haber HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1790111307707_wugvgu.png",
+    "satelliteEn": "Türksat 42.0E",
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "ifuychfujth3tksns1zh": {
+    "id": "iFuyCHfUjth3TksNS1ZH",
+    "name": "iFuyCHfUjth3TksNS1ZH"
   }
 }
