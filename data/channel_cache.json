@@ -11336,17 +11336,17 @@
     "frequency": "12032 H 27500"
   },
   "ابوظبيالرياضية2": {
-    "id": "a9hKmcsuMzE8oj1inqTC",
-    "country": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/qmw8rum6lupcdbwkxrps.png",
-    "satelliteEn": "Nilesat 7.0W",
+    "id": "kSIL4EZHE2nruQeBfYuL",
     "free": true,
+    "satelliteEn": "Badr 26.0E",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/qmw8rum6lupcdbwkxrps.png",
     "name": "أبو ظبي الرياضية 2",
     "category": "sports",
-    "bundle": "عامة",
-    "satellite": "نايل سات",
+    "country": "",
     "displayName": "Abu Dhabi Sports 2",
-    "frequency": "11411 H 30000",
+    "frequency": "11804 H 30000",
+    "bundle": "عامة",
+    "satellite": "بدر 26",
     "encryption": "Mega Share"
   },
   "112miosports2": {
@@ -18370,5 +18370,9 @@
   "ifuychfujth3tksns1zh": {
     "id": "iFuyCHfUjth3TksNS1ZH",
     "name": "iFuyCHfUjth3TksNS1ZH"
+  },
+  "g5mtyz2nnqx5lnoaokpu": {
+    "id": "G5MTYZ2NNQx5LnOAokpu",
+    "name": "G5MTYZ2NNQx5LnOAokpu"
   }
 }
