@@ -18395,5 +18395,27 @@
   "dn2nvcylfpvnbeetrdlc": {
     "id": "dN2NvCylFpvNbEetrDlC",
     "name": "dN2NvCylFpvNbEetrDlC"
+  },
+  "aqwzq75sx3igekib6gwc": {
+    "id": "AQwZQ75Sx3iGekIB6gwc",
+    "name": "AQwZQ75Sx3iGekIB6gwc"
+  },
+  "العراقيةالعامة": {
+    "id": "9DYFONBme6hkitp7UB1j",
+    "name": "العراقية العامة",
+    "displayName": "Iraqia General HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788776815592_kig95x.png",
+    "satellite": "نايل سات",
+    "satelliteEn": "Nilesat 7.0W",
+    "frequency": "12563 H 27500",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "ipwas7yhculohhlgd61z": {
+    "id": "IPWAs7yhCuLOhhlGd61Z",
+    "name": "IPWAs7yhCuLOhhlGd61Z"
   }
 }
