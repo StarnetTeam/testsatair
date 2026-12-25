@@ -5344,18 +5344,17 @@
     "country": "ماليزيا"
   },
   "espn": {
-    "id": "dq7gpMqoQSwhMh9v8PVH",
-    "name": "ESPN+",
-    "displayName": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1785543277431_yqtct8.png",
-    "satellite": "",
-    "satelliteEn": "",
-    "frequency": "",
-    "free": false,
+    "id": "J5e6iKZ2X6qDUt0cx2eh",
+    "satellite": "استرا 23",
+    "bundle": "ضيقة",
+    "frequency": "11739 V 29900",
+    "displayName": "ESPN HD",
+    "country": "Netherlands",
+    "name": "ESPN",
     "category": "sports",
-    "country": "الولايات المتحدة",
-    "bundle": "عامة",
-    "encryption": "Mega Share"
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ljxtf9tcumi8jyskvkah.png",
+    "satelliteEn": "Astra 23.5E",
+    "free": false
   },
   "watchespn": {
     "id": "nJtkuieOh5lQ42UdkFve",
@@ -18417,5 +18416,19 @@
   "ipwas7yhculohhlgd61z": {
     "id": "IPWAs7yhCuLOhhlGd61Z",
     "name": "IPWAs7yhCuLOhhlGd61Z"
+  },
+  "تمازيغت8": {
+    "id": "ZpoZtM8n5pcilSZykHpB",
+    "name": "تمازيغت {8}",
+    "displayName": "Tamazight TV TNT",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1780887426752_g35ary.png",
+    "satellite": "بدر 26",
+    "satelliteEn": "Badr 26.0E",
+    "frequency": "11180 V 27500",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
