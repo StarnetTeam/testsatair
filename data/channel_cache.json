@@ -1649,18 +1649,17 @@
     "encryption": "VIP"
   },
   "canalsport": {
-    "id": "yzoZCv3miuyWsVQAX6rS",
+    "id": "LFXysKfiwOdKnoqQCdYR",
     "name": "Canal+ Sport",
-    "displayName": "CANAL+ SPORT HD",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/wamuorqldvzabhoovhku.png",
-    "satellite": "هوت بيرد",
-    "satelliteEn": "Hotbird 13.0E",
-    "frequency": "11278 V 27500",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/fgmrygf14zixxra144sr.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "country": "Poland",
-    "bundle": "عامة",
-    "encryption": "Mega Share"
+    "country": "Slovakia",
+    "bundle": "عامة"
   },
   "canallive3": {
     "id": "ClLxxfmMwTTxAEZJI4im",
@@ -18374,5 +18373,27 @@
   "g5mtyz2nnqx5lnoaokpu": {
     "id": "G5MTYZ2NNQx5LnOAokpu",
     "name": "G5MTYZ2NNQx5LnOAokpu"
+  },
+  "cddxd6vuiexgcoiynxax": {
+    "id": "CDdXD6VuIEXGCoIynxaX",
+    "name": "CDdXD6VuIEXGCoIynxaX"
+  },
+  "aliraqiyasports": {
+    "id": "xit6Cp0SGIluJorEpG8b",
+    "frequency": "",
+    "satellite": "",
+    "free": true,
+    "name": "Al Iraqiya Sports",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1789316063219_16sq7p.png",
+    "satelliteEn": "",
+    "category": "sports",
+    "country": "العراق",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "dn2nvcylfpvnbeetrdlc": {
+    "id": "dN2NvCylFpvNbEetrDlC",
+    "name": "dN2NvCylFpvNbEetrDlC"
   }
 }
