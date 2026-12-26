@@ -13024,17 +13024,18 @@
     "country": "كوسوفو"
   },
   "fox": {
-    "id": "2Y8dxvtAMycAsNx72c4A",
-    "bundle": "عامة",
-    "satellite": "",
+    "id": "bQg7LVVRg9uDNloi0fUY",
+    "name": "FOX",
     "displayName": "",
-    "frequency": "",
-    "country": "المكسيك",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1780888495161_2gvvkd.png",
+    "satellite": "",
     "satelliteEn": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/sntr6xs5uywzrjkf4ywo.png",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "name": "FOX+"
+    "country": "بنما",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   },
   "vsportpremierleague2": {
     "id": "NYWFqSUE0USJPfo0zg1o",
@@ -18428,6 +18429,24 @@
     "free": true,
     "category": "entertainment",
     "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "ck87imk4krq0aorkypps": {
+    "id": "Ck87IMk4kRQ0aorKYpPS",
+    "name": "Ck87IMk4kRQ0aorKYpPS"
+  },
+  "المغربيةالرياضيةhd1": {
+    "id": "mhJ5NflOLxjEwWk9asco",
+    "category": "sports",
+    "name": "المغربية الرياضية HD 1",
+    "free": true,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/dhhrdr65zrrdn00vnt16.png",
+    "satelliteEn": "Badr 26.0E",
+    "country": "",
+    "frequency": "11623 V 27500",
+    "displayName": "Arryadia HD 1",
+    "satellite": "بدر 26",
     "bundle": "عامة",
     "encryption": "Mega Share"
   }
