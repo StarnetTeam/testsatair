@@ -18471,5 +18471,36 @@
   "lhuqvi5fjxqwdvf5blkj": {
     "id": "LhuQVi5FJxqwDVf5BlkJ",
     "name": "LhuQVi5FJxqwDVf5BlkJ"
+  },
+  "1gqgrt1gticpwf3wchxj": {
+    "id": "1gqGrt1gticPwF3wcHxJ",
+    "name": "1gqGrt1gticPwF3wcHxJ"
+  },
+  "novasportsnews": {
+    "id": "RT2e9oouSxLQqFT2xRTL",
+    "name": "Nova Sports News",
+    "displayName": "Nova Sports News HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_RT2e9oouSxLQqFT2xRTL_logo.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "11938 H 30000",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "ضيقة",
+    "encryption": "Apollo"
+  },
+  "skysport1nz": {
+    "id": "6JPoxbvkkbb7iyS2c5Nr",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة",
+    "category": "sports",
+    "name": "Sky Sport 1 NZ",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/f6toxrcq0agkt6zzdnuf.png",
+    "country": "المحيط الهادئ"
   }
 }
