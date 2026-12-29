@@ -7191,17 +7191,17 @@
     "encryption": "Mega Share"
   },
   "spotvprime": {
-    "id": "5bDTtTcbFuHiXyRyAkqb",
+    "id": "l7B2xgZiZGlj1XJcfFBE",
     "satellite": "",
     "bundle": "عامة",
     "frequency": "",
     "displayName": "",
     "country": "كوريا الجنوبية",
-    "name": "SPOTV Prime",
     "category": "sports",
-    "free": false,
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/hi0rgpuipaggzpkbvmkv.png",
-    "satelliteEn": ""
+    "name": "SPOTV Prime+",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ngrb8mpqr7csm1c9w5at.png",
+    "free": false
   },
   "artsport2": {
     "id": "xvYHFf23qO0UtZT2ksk9",
@@ -11334,17 +11334,17 @@
     "frequency": "12032 H 27500"
   },
   "ابوظبيالرياضية2": {
-    "id": "kSIL4EZHE2nruQeBfYuL",
-    "free": true,
-    "satelliteEn": "Badr 26.0E",
+    "id": "a9hKmcsuMzE8oj1inqTC",
+    "country": "",
     "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/qmw8rum6lupcdbwkxrps.png",
+    "satelliteEn": "Nilesat 7.0W",
+    "free": true,
     "name": "أبو ظبي الرياضية 2",
     "category": "sports",
-    "country": "",
-    "displayName": "Abu Dhabi Sports 2",
-    "frequency": "11804 H 30000",
     "bundle": "عامة",
-    "satellite": "بدر 26",
+    "satellite": "نايل سات",
+    "displayName": "Abu Dhabi Sports 2",
+    "frequency": "11411 H 30000",
     "encryption": "Mega Share"
   },
   "112miosports2": {
@@ -13024,18 +13024,17 @@
     "country": "كوسوفو"
   },
   "fox": {
-    "id": "bQg7LVVRg9uDNloi0fUY",
-    "name": "FOX",
-    "displayName": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1780888495161_2gvvkd.png",
+    "id": "2Y8dxvtAMycAsNx72c4A",
+    "bundle": "عامة",
     "satellite": "",
-    "satelliteEn": "",
+    "displayName": "",
     "frequency": "",
+    "country": "المكسيك",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/sntr6xs5uywzrjkf4ywo.png",
     "free": false,
     "category": "sports",
-    "country": "بنما",
-    "bundle": "عامة",
-    "encryption": "Mega Share"
+    "name": "FOX+"
   },
   "vsportpremierleague2": {
     "id": "NYWFqSUE0USJPfo0zg1o",
@@ -18502,5 +18501,66 @@
     "free": false,
     "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/f6toxrcq0agkt6zzdnuf.png",
     "country": "المحيط الهادئ"
+  },
+  "ulkfrq7ginjuvk1jyney": {
+    "id": "ULkFrq7GinJuVK1jyNEy",
+    "name": "ULkFrq7GinJuVK1jyNEy"
+  },
+  "rqqfp8w5nucd12keviiy": {
+    "id": "rqQFP8W5NUcd12kEVIIy",
+    "name": "rqQFP8W5NUcd12kEVIIy"
+  },
+  "g6kmhs2z6b51aepvxyul": {
+    "id": "g6kMhS2Z6B51AepVXYuL",
+    "name": "g6kMhS2Z6B51AepVXYuL"
+  },
+  "m76kq9ymagkejdsaq2xt": {
+    "id": "M76Kq9ymagKejdSaQ2Xt",
+    "name": "M76Kq9ymagKejdSaQ2Xt"
+  },
+  "pirauztjn3nybkkbtedg": {
+    "id": "piRaUZTjn3nybKKbtedg",
+    "name": "piRaUZTjn3nybKKbtedg"
+  },
+  "3v9omqlmwiryr7aoownp": {
+    "id": "3V9OMqLmwIryr7AoOWnP",
+    "name": "3V9OMqLmwIryr7AoOWnP"
+  },
+  "hqh0lfn7jkrzkoeqgzav": {
+    "id": "HQH0LfN7jKRzKoEQGZaV",
+    "name": "HQH0LfN7jKRzKoEQGZaV"
+  },
+  "blfyst7asqwlj9wpyan3": {
+    "id": "BLfYsT7aSqwlJ9WpYAn3",
+    "name": "BLfYsT7aSqwlJ9WpYAn3"
+  },
+  "zbctv": {
+    "id": "wr8fIm4xaV78d4WgqQY5",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة",
+    "category": "sports",
+    "name": "ZBC TV",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/i7pqm5plqysnyssh4rqy.png",
+    "free": false,
+    "country": "زيمبابوي"
+  },
+  "ygvcglurnci0mlzxt7ei": {
+    "id": "yGvcGlURnci0Mlzxt7eI",
+    "name": "yGvcGlURnci0Mlzxt7eI"
+  },
+  "atlew8s1vhd2yqf9qvy1": {
+    "id": "atleW8S1VHD2yQF9qVy1",
+    "name": "atleW8S1VHD2yQF9qVy1"
+  },
+  "ss0d7or5tkux24c6c1km": {
+    "id": "sS0D7oR5Tkux24C6c1kM",
+    "name": "sS0D7oR5Tkux24C6c1kM"
+  },
+  "duo2vmaguzvmxxxfqe1w": {
+    "id": "duo2VMaguZVmXXXfQE1W",
+    "name": "duo2VMaguZVmXXXfQE1W"
   }
 }
