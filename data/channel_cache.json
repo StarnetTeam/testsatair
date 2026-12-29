@@ -18562,5 +18562,27 @@
   "duo2vmaguzvmxxxfqe1w": {
     "id": "duo2VMaguZVmXXXfQE1W",
     "name": "duo2VMaguZVmXXXfQE1W"
+  },
+  "zmrefm4q1ajlqazggmu8": {
+    "id": "zmrEfm4q1AJLQAzGGMU8",
+    "name": "zmrEfm4q1AJLQAzGGMU8"
+  },
+  "y7pa53e2vdbrxr04zyue": {
+    "id": "Y7PA53E2VdbRXR04ZyUe",
+    "name": "Y7PA53E2VdbRXR04ZyUe"
+  },
+  "الجزايريةالرابعة": {
+    "id": "6YxFjTHt0UJEx5hhxjrz",
+    "name": "الجزائرية الرابعة",
+    "displayName": "TV 4 Amazigh HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1789866527544_9780vf.png",
+    "satellite": "بدر 26",
+    "satelliteEn": "Badr 26.0E",
+    "frequency": "12523 V 30000",
+    "free": true,
+    "category": "entertainment",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
