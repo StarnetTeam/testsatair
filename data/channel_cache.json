@@ -18584,5 +18584,71 @@
     "country": "",
     "bundle": "عامة",
     "encryption": "Mega Share"
+  },
+  "625nowpremierleague5": {
+    "id": "34KwXay2tyS2ATRiEpcz",
+    "name": "625 Now Premier League 5",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1788340680713_qw0ifh.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "هونغ كونغ",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "n150fmcgen9vaxcbpflt": {
+    "id": "n150FmCgen9vaXcBpFLT",
+    "name": "n150FmCgen9vaXcBpFLT"
+  },
+  "skysport4k": {
+    "id": "cfeTLf47SHrySyWLMk3O",
+    "satellite": "هوت بيرد",
+    "frequency": "11996 V 29900",
+    "name": "Sky Sport 4K",
+    "free": false,
+    "displayName": "Sky Sport 4K HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1792041722070_mm9cop.png",
+    "satelliteEn": "Hotbird 13.0E",
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "ليست مكسورة"
+  },
+  "jh2goibpiytpmro4qipr": {
+    "id": "Jh2goIBpIyTPmRO4QiPR",
+    "name": "Jh2goIBpIyTPmRO4QiPR"
+  },
+  "dr1lhfdjqfs0ol2mcab0": {
+    "id": "dr1LhfDJQFs0ol2mCAB0",
+    "name": "dr1LhfDJQFs0ol2mCAB0"
+  },
+  "akv45lznli6v5nfdvvm1": {
+    "id": "akv45lZNli6v5NFdVVm1",
+    "name": "akv45lZNli6v5NFdVVm1"
+  },
+  "bpcwuo6mmq67vq7nbqru": {
+    "id": "BpCwUo6Mmq67vq7nBQrU",
+    "name": "BpCwUo6Mmq67vq7nBQrU"
+  },
+  "webbvhjrxnqfbz2kxphz": {
+    "id": "wEbBVHjRxNqfbz2KxpHz",
+    "name": "wEbBVHjRxNqfbz2KxpHz"
+  },
+  "omantvsport": {
+    "id": "wTrI2HGYXF6sYrn75gqN",
+    "name": "Oman TV Sport",
+    "displayName": "Oman TV Sport HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1777392074011_eh20sc.png",
+    "satellite": "يوتل 21",
+    "satelliteEn": "Eutel 21.5E",
+    "frequency": "11627 V 14400",
+    "free": true,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
