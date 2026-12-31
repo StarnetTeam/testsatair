@@ -1649,17 +1649,18 @@
     "encryption": "VIP"
   },
   "canalsport": {
-    "id": "LFXysKfiwOdKnoqQCdYR",
+    "id": "yzoZCv3miuyWsVQAX6rS",
     "name": "Canal+ Sport",
-    "displayName": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/fgmrygf14zixxra144sr.png",
-    "satellite": "",
-    "satelliteEn": "",
-    "frequency": "",
+    "displayName": "CANAL+ SPORT HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/wamuorqldvzabhoovhku.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "11278 V 27500",
     "free": false,
     "category": "sports",
-    "country": "Slovakia",
-    "bundle": "عامة"
+    "country": "Poland",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   },
   "canallive3": {
     "id": "ClLxxfmMwTTxAEZJI4im",
@@ -5344,17 +5345,18 @@
     "country": "ماليزيا"
   },
   "espn": {
-    "id": "J5e6iKZ2X6qDUt0cx2eh",
-    "satellite": "استرا 23",
-    "bundle": "ضيقة",
-    "frequency": "11739 V 29900",
-    "displayName": "ESPN HD",
-    "country": "Netherlands",
-    "name": "ESPN",
+    "id": "dq7gpMqoQSwhMh9v8PVH",
+    "name": "ESPN+",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1785543277431_yqtct8.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
     "category": "sports",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ljxtf9tcumi8jyskvkah.png",
-    "satelliteEn": "Astra 23.5E",
-    "free": false
+    "country": "الولايات المتحدة",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   },
   "watchespn": {
     "id": "nJtkuieOh5lQ42UdkFve",
@@ -11085,17 +11087,17 @@
     "name": "12oTjdcA8PMQyZiAJlN5"
   },
   "beinsports1": {
-    "id": "jrO7WSmFV77UDQbZR3H5",
-    "satellite": "",
-    "bundle": "عامة",
-    "frequency": "",
-    "displayName": "",
-    "country": "Monaco",
+    "id": "ICvEsyu5E0OaBEujepgJ",
     "category": "sports",
     "name": "beIN Sports 1",
     "satelliteEn": "",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/fpyn9x46evff0hgnsfot.png",
-    "free": false
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/vgsub08mwgawjjr4iqoq.png",
+    "free": false,
+    "country": "Australia",
+    "frequency": "",
+    "displayName": "",
+    "satellite": "",
+    "bundle": "عامة"
   },
   "skysport1hd": {
     "id": "o4rq5AZ5t1t4FEWmBEW6",
@@ -11280,18 +11282,17 @@
     "displayName": "Nova Sport 2 CZ HD"
   },
   "beinsports2": {
-    "id": "WLoS2gGeDMHuz2JQPmTQ",
-    "name": "beIN Sports 2",
-    "displayName": "beIN Sports 2 France",
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_WLoS2gGeDMHuz2JQPmTQ_logo.png",
-    "satellite": "استرا 19",
-    "satelliteEn": "Astra 19.2E",
-    "frequency": "11856 V 29700",
+    "id": "l11pDRDdy7NounoCjRLY",
+    "name": "beIN SPORTS 2",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ieyyjwm5oc0d7dso6s0c.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
     "free": false,
     "category": "sports",
-    "country": "France",
-    "bundle": "عامة",
-    "encryption": "ليست مكسورة"
+    "country": "Australia",
+    "bundle": "عامة"
   },
   "elevensports3poland": {
     "id": "isU2dfIH2ICKvW3oTCe7",
@@ -18650,5 +18651,32 @@
     "country": "",
     "bundle": "عامة",
     "encryption": "Mega Share"
+  },
+  "skysport259": {
+    "id": "hTuKPCMUKcdpk5s15NFf",
+    "name": "Sky Sport 259",
+    "displayName": "Sky Sport 259 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_hTuKPCMUKcdpk5s15NFf_logo.png",
+    "satellite": "هوت بيرد",
+    "satelliteEn": "Hotbird 13.0E",
+    "frequency": "11843 V 29900",
+    "free": false,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "ليست مكسورة"
+  },
+  "tv2sportdenmark": {
+    "id": "B9SraJknqApkG0YzhmvW",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_B9SraJknqApkG0YzhmvW_logo.webp",
+    "free": false,
+    "category": "sports",
+    "name": "TV2 Sport Denmark",
+    "country": "الدنمارك",
+    "displayName": "",
+    "frequency": "",
+    "bundle": "عامة",
+    "satellite": ""
   }
 }
