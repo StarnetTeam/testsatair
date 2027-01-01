@@ -122366,7 +122366,7 @@
     "time": "03:30 م",
     "competition": "الدوري الليبي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ijj1ju5pedc2s4d6a3bv.png",
-    "round": "الجولة 10 - الذهاب",
+    "round": "الجولة 10",
     "stadium": "ملعب العزيزية",
     "status": "NS",
     "score": {
@@ -124208,34 +124208,13 @@
     ]
   },
   {
-    "id": "m_1798485221769_9n8q3b",
-    "date": "2027-01-02",
-    "team1": "العسكري",
-    "team2": "الإفريقي",
-    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mmh2vz0h0vapn6ge3kke.png",
-    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/z8chj4jiniihvpek5jez.png",
-    "time": "06:00 م",
-    "competition": "الدوري الليبي",
-    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ijj1ju5pedc2s4d6a3bv.png",
-    "round": "الجولة 10",
-    "stadium": "ملعب شهداء بنينا",
-    "status": "NS",
-    "score": {
-      "home": null,
-      "away": null
-    },
-    "commentator": "",
-    "channels": [],
-    "channel_details": []
-  },
-  {
     "id": "m_1798485221743_uv01d6",
     "date": "2027-01-02",
     "team1": "الوصل",
     "team2": "النصر",
     "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/dna1abxzkj1gpgsxn4p3.png",
     "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/q7soy4coekzbg6hruc23.png",
-    "time": "06:00 م",
+    "time": "05:45 م",
     "competition": "الدوري الإماراتي للمحترفين",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/competitions_Ssy0Co382iTBzZdTjawF_logo.png",
     "round": "الجولة 13 - الذهاب",
@@ -124262,6 +124241,27 @@
         "commentator": "غير مدرج"
       }
     ]
+  },
+  {
+    "id": "m_1798485221769_9n8q3b",
+    "date": "2027-01-02",
+    "team1": "العسكري",
+    "team2": "الإفريقي",
+    "logo1": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/mmh2vz0h0vapn6ge3kke.png",
+    "logo2": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/teams/z8chj4jiniihvpek5jez.png",
+    "time": "06:00 م",
+    "competition": "الدوري الليبي",
+    "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ijj1ju5pedc2s4d6a3bv.png",
+    "round": "الجولة 10",
+    "stadium": "ملعب شهداء بنينا",
+    "status": "NS",
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "commentator": "",
+    "channels": [],
+    "channel_details": []
   },
   {
     "id": "m_1798485221665_6z2532",
@@ -124429,7 +124429,7 @@
     "competition": "الدوري المغربي",
     "competitionLogo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/competitions/ir7fq8084jw7ij13u6ub.png",
     "round": "الجولة 13 - الذهاب",
-    "stadium": "ملعب أدرار",
+    "stadium": "ملعب مولاي رشيد",
     "status": "NS",
     "score": {
       "home": null,

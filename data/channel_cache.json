@@ -1582,17 +1582,17 @@
     "displayName": ""
   },
   "onsports": {
-    "id": "nmPulKWl4vJN22ocOoy0",
-    "satelliteEn": "",
-    "free": false,
-    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/gbuzymbjfnsylhaklnlj.png",
-    "category": "sports",
-    "name": "ON Sports",
-    "country": "Vietnam",
-    "displayName": "",
+    "id": "B7S02MGwDAX2xVgEzUW6",
     "frequency": "",
+    "displayName": "",
+    "satellite": "",
     "bundle": "عامة",
-    "satellite": ""
+    "category": "sports",
+    "name": "On Sports+",
+    "satelliteEn": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/ggwliz7m6mbvyzqmsyyp.png",
+    "free": false,
+    "country": "فيتنام"
   },
   "tv360": {
     "id": "PBhRg4iS04C4R7p7VrFU",
@@ -18678,5 +18678,44 @@
     "frequency": "",
     "bundle": "عامة",
     "satellite": ""
+  },
+  "hagerietv": {
+    "id": "5umIAxOBOV3UCTXUh4F6",
+    "name": "Hagerie TV",
+    "displayName": "",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1781163260901_dxqzlr.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": false,
+    "category": "sports",
+    "country": "إثيوبيا",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
+  },
+  "w34p07y4h97fawiuhlmh": {
+    "id": "w34P07y4H97fAWIuHLmH",
+    "name": "w34P07y4H97fAWIuHLmH"
+  },
+  "zfxys8b0zsrtqvu9lzvo": {
+    "id": "zfXYS8b0ZsrtqvU9LzVO",
+    "name": "zfXYS8b0ZsrtqvU9LzVO"
+  },
+  "rushsports2": {
+    "id": "Q73klei1lNrKuYxl18OG",
+    "country": "الكاريبي",
+    "category": "sports",
+    "name": "Rush Sports 2",
+    "satelliteEn": "",
+    "free": false,
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/channels_Q73klei1lNrKuYxl18OG_logo.jpg",
+    "satellite": "",
+    "bundle": "عامة",
+    "frequency": "",
+    "displayName": ""
+  },
+  "7azqmjknnfz0e43fnp4z": {
+    "id": "7azqmJkNnFZ0e43fNp4z",
+    "name": "7azqmJkNnFZ0e43fNp4z"
   }
 }
