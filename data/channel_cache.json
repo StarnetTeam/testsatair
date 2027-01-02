@@ -18717,5 +18717,23 @@
   "7azqmjknnfz0e43fnp4z": {
     "id": "7azqmJkNnFZ0e43fNp4z",
     "name": "7azqmJkNnFZ0e43fNp4z"
+  },
+  "eumnvg73ubbn5thcriwb": {
+    "id": "eUmNVg73uBBN5thcRiWb",
+    "name": "eUmNVg73uBBN5thcRiWb"
+  },
+  "sharjahsports2": {
+    "id": "4NRuyWYPhQ1AXpgaZIjQ",
+    "name": "Sharjah Sports 2",
+    "displayName": "Sharjah Sports 2 HD",
+    "logo": "https://pub-01ffc6064b9b435aa726a53a561a6f53.r2.dev/satair/channels/1775339618072_m4otwy.png",
+    "satellite": "",
+    "satelliteEn": "",
+    "frequency": "",
+    "free": true,
+    "category": "sports",
+    "country": "",
+    "bundle": "عامة",
+    "encryption": "Mega Share"
   }
 }
