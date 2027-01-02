@@ -619757,7 +619757,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898438+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157520+02:00"
   },
   {
     "id": "m_1798485221645_70r32l",
@@ -621588,10 +621588,11 @@
       "GGyp0eVowbElhBnbqZbY",
       "iIkfmUCDe3hbVwHwa7GJ",
       "mPgs9Eh3DZ7E1WJNNjIA",
-      "emZSgoQJK0UJVcEXWl6O"
+      "emZSgoQJK0UJVcEXWl6O",
+      "1IjrMAcKrWI6lLZ7lYR8"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897088+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156532+02:00"
   },
   {
     "id": "m_1798485221600_vsalfg",
@@ -623714,10 +623715,13 @@
       "LGoO4RwNuQKALJh22Ali",
       "6i2wSfsYCifkGjmT5MxE",
       "tdOuFJBiJ6JuEIPy6wgG",
-      "CXWykwK49xxZ5l7V6p3B"
+      "CXWykwK49xxZ5l7V6p3B",
+      "njxSN8q0P0dP2y0ygiUE",
+      "ItligKjvUKulwMRa88Dn",
+      "z9bZn4iEGncJ25xffiVE"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.895268+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155162+02:00"
   },
   {
     "id": "m_1798485221746_nght1e",
@@ -624447,7 +624451,7 @@
       "CWImpttCViImYCNVoIs3"
     ],
     "commentator": "سالم السالمي",
-    "lastUpdated": "2027-01-02T09:56:06.898418+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157500+02:00"
   },
   {
     "id": "m_1798485221734_b7b0gi",
@@ -624492,7 +624496,7 @@
       "HoAN4DkUdlA0GB8Nxk7o"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898329+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157436+02:00"
   },
   {
     "id": "m_1798485221738_yp2w9r",
@@ -624603,7 +624607,7 @@
       "mTk7EkRy10uUskh0h0av"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898339+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157445+02:00"
   },
   {
     "id": "m_1798485221717_x1p3xf",
@@ -624628,7 +624632,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898305+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157420+02:00"
   },
   {
     "id": "m_1798485221731_5rlof5",
@@ -624646,8 +624650,8 @@
     "stadium": "ملعب بوجمعة الكميتي",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 10,
+      "away": 0
     },
     "channels": [],
     "channel_details": [],
@@ -624655,8 +624659,8 @@
       "Ww7ZTJ3DfpTAd0J7VWeC"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:05.900268+02:00",
-    "detailUpdated": "2027-01-02T09:56:05.900268+02:00"
+    "lastUpdated": "2027-01-02T16:56:55.324644+02:00",
+    "detailUpdated": "2027-01-02T16:56:55.324644+02:00"
   },
   {
     "id": "m_1798485221721_as5pqj",
@@ -624674,8 +624678,8 @@
     "stadium": "الملعب الأولمبي حمادي العقربي",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 10,
+      "away": 0
     },
     "channels": [],
     "channel_details": [],
@@ -624683,8 +624687,8 @@
       "1Kp1MFIp81DN1UvhaZ9v"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:05.900268+02:00",
-    "detailUpdated": "2027-01-02T09:56:05.900268+02:00"
+    "lastUpdated": "2027-01-02T16:56:55.324644+02:00",
+    "detailUpdated": "2027-01-02T16:56:55.324644+02:00"
   },
   {
     "id": "m_1798485221727_u1bal8",
@@ -624702,8 +624706,8 @@
     "stadium": "استاد عبدالعزيز الشتيوي",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 10,
+      "away": 0
     },
     "channels": [],
     "channel_details": [],
@@ -624711,8 +624715,8 @@
       "Ww7ZTJ3DfpTAd0J7VWeC"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:05.900268+02:00",
-    "detailUpdated": "2027-01-02T09:56:05.900268+02:00"
+    "lastUpdated": "2027-01-02T16:56:55.324644+02:00",
+    "detailUpdated": "2027-01-02T16:56:55.324644+02:00"
   },
   {
     "id": "m_1798485221630_31mizh",
@@ -626920,10 +626924,11 @@
       "mPgs9Eh3DZ7E1WJNNjIA",
       "zGaJhfSxTMzdJBCKDhGz",
       "8X2qm2iKAWZgkyVCVCve",
-      "Q73klei1lNrKuYxl18OG"
+      "Q73klei1lNrKuYxl18OG",
+      "KLP6VvgKuB5Tpaqviwk6"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.896434+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156039+02:00"
   },
   {
     "id": "m_1798485221714_4ogaq7",
@@ -626948,7 +626953,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898300+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157417+02:00"
   },
   {
     "id": "m_1798485221724_yy0enl",
@@ -626973,7 +626978,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898314+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157426+02:00"
   },
   {
     "id": "m_1798485221685_txqoyg",
@@ -627068,7 +627073,7 @@
       "8QBBdEkRGtjkWlgMPPe9"
     ],
     "commentator": "ماهر المصطفى",
-    "lastUpdated": "2027-01-02T09:56:06.898122+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157283+02:00"
   },
   {
     "id": "m_1798485221765_9z4o0n",
@@ -627093,7 +627098,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898442+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157522+02:00"
   },
   {
     "id": "m_1798485221653_mz1360",
@@ -628526,10 +628531,11 @@
       "iIkfmUCDe3hbVwHwa7GJ",
       "HzyzwP7a78YZimL7ghWb",
       "mPgs9Eh3DZ7E1WJNNjIA",
-      "hfcrD87iTYC3PmA0lKme"
+      "hfcrD87iTYC3PmA0lKme",
+      "xktGyV22oKpZU30DZsC0"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897338+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156721+02:00"
   },
   {
     "id": "m_1798485221649_vzgi20",
@@ -630356,10 +630362,11 @@
       "aeYfy8FmHwPtBMR6okYB",
       "X2fvKjGTvv3Kgc86eNWI",
       "Epu3FyAf9CulkvpAbqc9",
-      "emZSgoQJK0UJVcEXWl6O"
+      "emZSgoQJK0UJVcEXWl6O",
+      "1IjrMAcKrWI6lLZ7lYR8"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897229+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156637+02:00"
   },
   {
     "id": "m_1798485221689_sp63yi",
@@ -630503,7 +630510,7 @@
       "Syp9MOfAH2jeUvR9E11w"
     ],
     "commentator": "سعد يحيى",
-    "lastUpdated": "2027-01-02T09:56:06.898137+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157293+02:00"
   },
   {
     "id": "m_1798485221606_785b9f",
@@ -632332,10 +632339,12 @@
       "2IP8mP5QpU0wHtfTzSuk",
       "w34P07y4H97fAWIuHLmH",
       "wr8fIm4xaV78d4WgqQY5",
-      "zfXYS8b0ZsrtqvU9LzVO"
+      "zfXYS8b0ZsrtqvU9LzVO",
+      "z9bZn4iEGncJ25xffiVE",
+      "bRvelqCeCWJr0wvoLt8z"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.895482+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155322+02:00"
   },
   {
     "id": "m_1798485221610_gzg7r4",
@@ -633909,7 +633918,7 @@
       "aak49lMhOVwEgA3GKQj2"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.895614+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155411+02:00"
   },
   {
     "id": "m_1798485221622_i0d5jt",
@@ -635330,7 +635339,7 @@
       "aak49lMhOVwEgA3GKQj2"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.896074+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155758+02:00"
   },
   {
     "id": "m_1798485221751_mgsjrc",
@@ -635390,7 +635399,7 @@
       "12RNnOXg5UEZGPjXy07k"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898426+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157513+02:00"
   },
   {
     "id": "m_1798485221614_841cnv",
@@ -637343,10 +637352,13 @@
       "ZD3V3vli8bVUskZDUuII",
       "aak49lMhOVwEgA3GKQj2",
       "LGoO4RwNuQKALJh22Ali",
-      "6i2wSfsYCifkGjmT5MxE"
+      "6i2wSfsYCifkGjmT5MxE",
+      "njxSN8q0P0dP2y0ygiUE",
+      "ItligKjvUKulwMRa88Dn",
+      "KLP6VvgKuB5Tpaqviwk6"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.895798+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155552+02:00"
   },
   {
     "id": "m_1798485221758_4gpn43",
@@ -637371,7 +637383,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898435+02:00",
+    "lastUpdated": "2027-01-02T16:56:56.157518+02:00",
     "detailUpdated": "2027-01-02T03:22:43.921503+02:00"
   },
   {
@@ -638837,7 +638849,7 @@
       "aak49lMhOVwEgA3GKQj2"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.895923+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155641+02:00"
   },
   {
     "id": "m_1798485221755_4upwph",
@@ -638881,7 +638893,7 @@
       "6PVKbNQgLLCTlbvctvV0"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898431+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157516+02:00"
   },
   {
     "id": "m_1798485221633_mhxqhj",
@@ -640977,7 +640989,7 @@
       "Q73klei1lNrKuYxl18OG"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.896588+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156149+02:00"
   },
   {
     "id": "m_1798485221743_uv01d6",
@@ -641102,10 +641114,11 @@
       "HoAN4DkUdlA0GB8Nxk7o",
       "OwLCSBxSs5B5hmawAEzB",
       "5zmJu3pzKdKonShJqBqh",
-      "kUTpJZyvCpitUQmd8uV6"
+      "kUTpJZyvCpitUQmd8uV6",
+      "esOMEkfi7OIB7SYBzaIw"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.898354+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157456+02:00"
   },
   {
     "id": "m_1798485221769_9n8q3b",
@@ -641130,7 +641143,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898445+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157524+02:00"
   },
   {
     "id": "m_1798485221665_6z2532",
@@ -642330,7 +642343,7 @@
       "AdD51H98fyItxAVeQ7Wb"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897764+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157035+02:00"
   },
   {
     "id": "m_1798485221700_gy32ap",
@@ -642357,7 +642370,7 @@
       "7pvszqDUpJ5lMeMZaixk"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898277+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157402+02:00"
   },
   {
     "id": "m_1798485221693_y1onm6",
@@ -642944,10 +642957,13 @@
       "yfV4CGNKouETjpzOAkIj",
       "FUc84MM1JHk4TD0V35lp",
       "LGoO4RwNuQKALJh22Ali",
-      "xE8OBkyy04SeVl2HPuGA"
+      "xE8OBkyy04SeVl2HPuGA",
+      "2Y8dxvtAMycAsNx72c4A",
+      "MLfL0VRZCNQL17JR47Oh",
+      "yR8GFWj79bjEc3WUBhcI"
     ],
     "commentator": "جعفر الصليح",
-    "lastUpdated": "2027-01-02T09:56:06.898196+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157341+02:00"
   },
   {
     "id": "m_1798485221772_ba5oqk",
@@ -642972,7 +642988,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898448+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157526+02:00"
   },
   {
     "id": "m_1798485221657_chq321",
@@ -644962,7 +644978,7 @@
       "emZSgoQJK0UJVcEXWl6O"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897497+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156836+02:00"
   },
   {
     "id": "m_1798485221626_kvu2f4",
@@ -647195,10 +647211,11 @@
       "6i2wSfsYCifkGjmT5MxE",
       "VmdqpTd0ixCWwrAkT4gf",
       "tdOuFJBiJ6JuEIPy6wgG",
-      "CXWykwK49xxZ5l7V6p3B"
+      "CXWykwK49xxZ5l7V6p3B",
+      "z9bZn4iEGncJ25xffiVE"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.896234+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.155882+02:00"
   },
   {
     "id": "m_1798485221637_2qlfly",
@@ -649276,10 +649293,12 @@
       "mPgs9Eh3DZ7E1WJNNjIA",
       "zGaJhfSxTMzdJBCKDhGz",
       "8X2qm2iKAWZgkyVCVCve",
-      "Q73klei1lNrKuYxl18OG"
+      "Q73klei1lNrKuYxl18OG",
+      "KLP6VvgKuB5Tpaqviwk6",
+      "YZZl0UYPTPpvsrL5cMJN"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.896737+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156269+02:00"
   },
   {
     "id": "m_1798485221707_d5l89e",
@@ -649306,7 +649325,7 @@
       "7pvszqDUpJ5lMeMZaixk"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898289+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157410+02:00"
   },
   {
     "id": "m_1798485221703_k0x3i2",
@@ -649334,7 +649353,7 @@
       "7azqmJkNnFZ0e43fNp4z"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898284+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157406+02:00"
   },
   {
     "id": "m_1798485221662_2r7v16",
@@ -651462,10 +651481,15 @@
       "iIkfmUCDe3hbVwHwa7GJ",
       "mPgs9Eh3DZ7E1WJNNjIA",
       "QxpCmUzawEyXvWFfWAQa",
-      "aeYfy8FmHwPtBMR6okYB"
+      "aeYfy8FmHwPtBMR6okYB",
+      "X2fvKjGTvv3Kgc86eNWI",
+      "Epu3FyAf9CulkvpAbqc9",
+      "njxSN8q0P0dP2y0ygiUE",
+      "ItligKjvUKulwMRa88Dn",
+      "KLP6VvgKuB5Tpaqviwk6"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897659+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156958+02:00"
   },
   {
     "id": "m_1798485221710_i3mkzu",
@@ -651483,18 +651507,19 @@
     "stadium": "ملعب طنجة الكبير",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 10,
+      "away": 0
     },
     "channels": [],
     "channel_details": [],
     "channelIds": [
       "7pvszqDUpJ5lMeMZaixk",
-      "zbsAkhD8i0jxm9BLgIFc"
+      "zbsAkhD8i0jxm9BLgIFc",
+      "UScy2cKFJ1YNdmsDNPUF"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:05.900268+02:00",
-    "detailUpdated": "2027-01-02T09:56:05.900268+02:00"
+    "lastUpdated": "2027-01-02T16:56:55.324644+02:00",
+    "detailUpdated": "2027-01-02T16:56:55.324644+02:00"
   },
   {
     "id": "m_1798485221641_sawi9l",
@@ -653713,10 +653738,11 @@
       "tdOuFJBiJ6JuEIPy6wgG",
       "CXWykwK49xxZ5l7V6p3B",
       "AdD51H98fyItxAVeQ7Wb",
-      "Q73klei1lNrKuYxl18OG"
+      "Q73klei1lNrKuYxl18OG",
+      "z9bZn4iEGncJ25xffiVE"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.896928+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.156405+02:00"
   },
   {
     "id": "m_1798485221681_p9injg",
@@ -654617,29 +654643,35 @@
       }
     ],
     "channelIds": [
-      "c7nf9mptQIdzMhRa8FFT",
       "QnQcUk0TQNZEiGH6L33h",
       "a5lIWVLIjJiaz7SANG9X",
+      "1fZOKl5j3ie8eIjQzJnL",
       "WQ1XvJaeJDO8Kn3b3fEq",
       "hjdl9IIevLXgUBFFnMw4",
       "0iHSTQxeCh0GkZ5Mr5vs",
       "xqdnD51Qd9Qrt5sDxQLD",
       "aYKZF68b68CYnILyVoBo",
       "AP0ZUBZyRjuD1uk576US",
+      "RR0RQbkOPZV2zikEowts",
       "ICzR4djDhhxuGQLAyQ3d",
       "201p4qDE3pXUiB5iZgdc",
       "OcGeIeDTEVZJAQFcpLr8",
+      "zx8uNus184jmd8xfwAKB",
       "aLSxDSUsmRLUIJqNqRJJ",
+      "2QGhvZCmzp2uRcbSayuf",
       "oNXZkW4yGWzDWzgg7HpW",
       "QRHcQ3xPrMYP6EKdm86Q",
       "2EKRTVXeBh33XRC0E6L4",
       "yhpiqBFZgSTkn6vTjds7",
+      "TL2zcIHvJflL9kYwapeN",
+      "yb0pHPZPnG1P3wrsISNV",
       "I9YbEOTMkmD1ekWyT28A",
       "T0yGsbS9EkrGRUpbuDxA",
       "qvXXZ3OYpQ8gnNpc2nO8",
       "mGXNv6VQ8BXTkJDIc6dp",
       "8aod9Xz8tJ5aA8GkKC9p",
       "cGYhRbbdC2DZGDkCLver",
+      "mp6c7YU9XJaG6NVtB0zg",
       "OmBVt5YfwtpIaLYVv79O",
       "meNSWfXjV6aUrMrJxEA8",
       "zqEdsO8N8HsjDZC2YfnL",
@@ -654655,6 +654687,9 @@
       "iO84HDhx1mBooypfuY7p",
       "whBBPiNokw56KXxc4WBA",
       "W4LNAOR9vCATlITrTUkY",
+      "z5K4VQgvhqP9Vd5hrJIq",
+      "dLCftKHK8CMrNnnxlrue",
+      "fNsfpBhTYmGsl7RdShPP",
       "So2G1UuBcuitekZ3BtkN",
       "737ntR2nRg0KMbsprZb5",
       "1plfd2R9w6FpkG94RSGa",
@@ -654664,30 +654699,22 @@
       "nAdhvW1eWJWPkQwHY5Ut",
       "WPoYWEBGerHEozPBhxD2",
       "JI6TInxZysf0XAJGDFGj",
-      "0cRXHDVxf7gp3LBj2bQA",
-      "1fZOKl5j3ie8eIjQzJnL",
-      "541g3NFSdww7eRBiegMj",
-      "zx8uNus184jmd8xfwAKB",
-      "2QGhvZCmzp2uRcbSayuf",
-      "z5K4VQgvhqP9Vd5hrJIq",
-      "dLCftKHK8CMrNnnxlrue",
-      "fNsfpBhTYmGsl7RdShPP",
       "62Dtc7GWE5fLu9sfVh3H",
       "dSmpFI2Es2JPAIVGiLe9",
+      "0cRXHDVxf7gp3LBj2bQA",
       "fXKqPr6AeVGdih51fzuj",
       "Fu6ABhhoNu1yv9z7IwXV",
-      "RR0RQbkOPZV2zikEowts",
-      "mp6c7YU9XJaG6NVtB0zg",
+      "541g3NFSdww7eRBiegMj",
+      "RLwCgwwJljjTVpYSE2Oz",
+      "sqChz8cIxlPpFpYJxa1F",
       "B7S02MGwDAX2xVgEzUW6",
       "0Z8x1UJD9BbyxFE1kMnR",
       "PBhRg4iS04C4R7p7VrFU",
       "sEtwewTu0DXTXmG96I7n",
-      "PCu3HsGAvsqfEI3b2rzR",
-      "yb0pHPZPnG1P3wrsISNV",
-      "RLwCgwwJljjTVpYSE2Oz"
+      "PCu3HsGAvsqfEI3b2rzR"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.898112+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157277+02:00"
   },
   {
     "id": "m_1798485221677_0cmll4",
@@ -655515,7 +655542,7 @@
       "b5nJVbbfN2A5P90Zp5yz"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.898027+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157217+02:00"
   },
   {
     "id": "m_1798485221669_z4cp3x",
@@ -656350,10 +656377,12 @@
       "vCok4h9g1g7YxTC8YB7W",
       "UsvBKSOm4MXdBzotOo7H",
       "GIrOguJDxj9d8i37TsKa",
-      "NHy8vn6IK1RGKayyLObI"
+      "NHy8vn6IK1RGKayyLObI",
+      "TL2zcIHvJflL9kYwapeN",
+      "sqChz8cIxlPpFpYJxa1F"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897838+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157085+02:00"
   },
   {
     "id": "m_1798485221673_304faq",
@@ -657892,7 +657921,7 @@
       "PCu3HsGAvsqfEI3b2rzR"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:06.897958+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157173+02:00"
   },
   {
     "id": "m_1798485221696_emia3y",
@@ -658890,10 +658919,13 @@
       "KPjJxOA3eJGJpj3JcoIY",
       "fXKqPr6AeVGdih51fzuj",
       "EJdB6PwDYSdvjfq4HARk",
-      "4bXb0A3SvO2utiS4qzmo"
+      "4bXb0A3SvO2utiS4qzmo",
+      "X2fvKjGTvv3Kgc86eNWI",
+      "JC4V5KfVQqcrpLbqJ2E2",
+      "bUr88UR66Fv7FmGv9m9u"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:06.898269+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.157396+02:00"
   },
   {
     "id": "m_1798485221889_555puh",
@@ -661016,7 +661048,7 @@
       "Aar0od1ZoVFSSWR3CLiu"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.102168+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459237+02:00"
   },
   {
     "id": "m_1798485222011_1w1ee1",
@@ -662074,7 +662106,7 @@
       "4NRuyWYPhQ1AXpgaZIjQ"
     ],
     "commentator": "سالم السالمي",
-    "lastUpdated": "2027-01-02T09:56:07.103206+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459941+02:00"
   },
   {
     "id": "m_1798485222033_tjvbvh",
@@ -662099,7 +662131,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103267+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459981+02:00"
   },
   {
     "id": "m_1798485221999_mlj1f0",
@@ -662161,7 +662193,7 @@
       "HoAN4DkUdlA0GB8Nxk7o"
     ],
     "commentator": "محمد الهنائي",
-    "lastUpdated": "2027-01-02T09:56:07.103114+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459876+02:00"
   },
   {
     "id": "m_1798485222037_6q3ejy",
@@ -662186,7 +662218,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103271+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459984+02:00"
   },
   {
     "id": "m_1798485221994_fbzgho",
@@ -662281,7 +662313,7 @@
       "5zmJu3pzKdKonShJqBqh"
     ],
     "commentator": "أحمد الحوسني",
-    "lastUpdated": "2027-01-02T09:56:07.103106+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459872+02:00"
   },
   {
     "id": "m_1798485221962_cny98e",
@@ -662306,7 +662338,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103062+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459846+02:00"
   },
   {
     "id": "m_1798485221987_ad2ct9",
@@ -662358,7 +662390,7 @@
       "eUmNVg73uBBN5thcRiWb"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.103091+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459862+02:00"
   },
   {
     "id": "m_1798485221990_6eykha",
@@ -662376,15 +662408,15 @@
     "stadium": "الملعب الأولمبي بسوسة",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 10,
+      "away": 0
     },
     "channels": [],
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:05.900268+02:00",
-    "detailUpdated": "2027-01-02T09:56:05.900268+02:00"
+    "lastUpdated": "2027-01-02T16:56:55.324644+02:00",
+    "detailUpdated": "2027-01-02T16:56:55.324644+02:00"
   },
   {
     "id": "m_1798485221982_uast74",
@@ -662409,7 +662441,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103083+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459858+02:00"
   },
   {
     "id": "m_1798485221978_onan06",
@@ -662434,7 +662466,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103079+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459856+02:00"
   },
   {
     "id": "m_1798485221867_l0z8ip",
@@ -664865,7 +664897,7 @@
       "tdOuFJBiJ6JuEIPy6wgG"
     ],
     "commentator": "أحمد البلوشي",
-    "lastUpdated": "2027-01-02T09:56:07.101333+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.458691+02:00"
   },
   {
     "id": "m_1798485222043_hib9hn",
@@ -664890,7 +664922,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103291+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459998+02:00"
   },
   {
     "id": "m_1798485221897_dvubwc",
@@ -666446,7 +666478,7 @@
       "mPgs9Eh3DZ7E1WJNNjIA"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.102373+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459382+02:00"
   },
   {
     "id": "m_1798485221858_r7ep55",
@@ -668979,7 +669011,7 @@
       "8X2qm2iKAWZgkyVCVCve"
     ],
     "commentator": "علي محمد علي",
-    "lastUpdated": "2027-01-02T09:56:07.100948+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.458393+02:00"
   },
   {
     "id": "m_1798485221893_hj2z8r",
@@ -670785,7 +670817,7 @@
       "hfcrD87iTYC3PmA0lKme"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.102275+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459312+02:00"
   },
   {
     "id": "m_1798485221910_zpdqer",
@@ -672155,7 +672187,7 @@
       "C1FLe97STr5OEaUgbRKg"
     ],
     "commentator": "جواد بدة",
-    "lastUpdated": "2027-01-02T09:56:07.102736+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459644+02:00"
   },
   {
     "id": "m_1798485222014_6xpzfu",
@@ -672619,7 +672651,7 @@
       "4NRuyWYPhQ1AXpgaZIjQ"
     ],
     "commentator": "محمد سليمان",
-    "lastUpdated": "2027-01-02T09:56:07.103238+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459962+02:00"
   },
   {
     "id": "m_1798485221872_j99k5y",
@@ -675281,7 +675313,7 @@
       "CXWykwK49xxZ5l7V6p3B"
     ],
     "commentator": "علي سعيد الكعبي",
-    "lastUpdated": "2027-01-02T09:56:07.101498+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.458810+02:00"
   },
   {
     "id": "m_1798485222040_bc4idt",
@@ -675299,15 +675331,15 @@
     "stadium": "",
     "status": "LIVE",
     "score": {
-      "home": 7,
-      "away": 30
+      "home": 10,
+      "away": 0
     },
     "channels": [],
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:05.900268+02:00",
-    "detailUpdated": "2027-01-02T09:56:05.900268+02:00"
+    "lastUpdated": "2027-01-02T16:56:55.324644+02:00",
+    "detailUpdated": "2027-01-02T16:56:55.324644+02:00"
   },
   {
     "id": "m_1798485222018_pktgk1",
@@ -675332,7 +675364,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103241+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459964+02:00"
   },
   {
     "id": "m_1798485221935_zta4s2",
@@ -675376,7 +675408,7 @@
       "NLkbfexkbjuBrp9XXJcE"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103025+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459822+02:00"
   },
   {
     "id": "m_1798485222007_20vqxc",
@@ -675504,7 +675536,7 @@
       "oY9ny781Lc7Pp0EBuj2d"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.103133+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459888+02:00"
   },
   {
     "id": "m_1798485222003_087oel",
@@ -675549,7 +675581,7 @@
       "kUTpJZyvCpitUQmd8uV6"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.103120+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459880+02:00"
   },
   {
     "id": "m_1798485221971_540wtx",
@@ -675574,7 +675606,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103070+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459850+02:00"
   },
   {
     "id": "m_1798485221952_9eoseb",
@@ -675626,7 +675658,7 @@
       "7azqmJkNnFZ0e43fNp4z"
     ],
     "commentator": "أيوب أديب",
-    "lastUpdated": "2027-01-02T09:56:07.103047+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459837+02:00"
   },
   {
     "id": "m_1798485221967_rxskxa",
@@ -675651,7 +675683,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103066+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459848+02:00"
   },
   {
     "id": "m_1798485221947_pm4i8y",
@@ -675713,7 +675745,7 @@
       "zbsAkhD8i0jxm9BLgIFc"
     ],
     "commentator": "محمد العدالي",
-    "lastUpdated": "2027-01-02T09:56:07.103040+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459832+02:00"
   },
   {
     "id": "m_1798485221913_tu3cpu",
@@ -677015,7 +677047,7 @@
       "6i2wSfsYCifkGjmT5MxE"
     ],
     "commentator": "أحمد عبده",
-    "lastUpdated": "2027-01-02T09:56:07.102837+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459698+02:00"
   },
   {
     "id": "m_1798485221920_hj88ji",
@@ -678045,7 +678077,7 @@
       "ieH8T6y6OjFdrrXCQBca"
     ],
     "commentator": "عبدالله الغامدي",
-    "lastUpdated": "2027-01-02T09:56:07.102905+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459745+02:00"
   },
   {
     "id": "m_1798485221863_1aq0aj",
@@ -680529,7 +680561,7 @@
       "8X2qm2iKAWZgkyVCVCve"
     ],
     "commentator": "حسن العيدروس",
-    "lastUpdated": "2027-01-02T09:56:07.101134+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.458529+02:00"
   },
   {
     "id": "m_1798485221901_99haef",
@@ -682664,7 +682696,7 @@
       "mPgs9Eh3DZ7E1WJNNjIA"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.102512+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459482+02:00"
   },
   {
     "id": "m_1798485221879_i23jy0",
@@ -684849,7 +684881,7 @@
       "AdD51H98fyItxAVeQ7Wb"
     ],
     "commentator": "محمد بركات",
-    "lastUpdated": "2027-01-02T09:56:07.101875+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459023+02:00"
   },
   {
     "id": "m_1798485221876_19n503",
@@ -686654,7 +686686,7 @@
       "mPgs9Eh3DZ7E1WJNNjIA"
     ],
     "commentator": "باسم الزير",
-    "lastUpdated": "2027-01-02T09:56:07.101694+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.458928+02:00"
   },
   {
     "id": "m_1798485221956_ta8nb8",
@@ -686699,7 +686731,7 @@
       "7pvszqDUpJ5lMeMZaixk"
     ],
     "commentator": "سفيان الرشيدي",
-    "lastUpdated": "2027-01-02T09:56:07.103053+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459840+02:00"
   },
   {
     "id": "m_1798485222024_fysehw",
@@ -686900,7 +686932,7 @@
       "cGYhRbbdC2DZGDkCLver"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103257+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459975+02:00"
   },
   {
     "id": "m_1798485222030_tvoga7",
@@ -686925,7 +686957,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103264+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459979+02:00"
   },
   {
     "id": "m_1798485222027_u4ychh",
@@ -686950,7 +686982,7 @@
     "channel_details": [],
     "channelIds": [],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103260+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459977+02:00"
   },
   {
     "id": "m_1798485221974_0arce2",
@@ -686994,7 +687026,7 @@
       "vNJ6Zu2c8fZKd0YazP8z"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103076+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459854+02:00"
   },
   {
     "id": "m_1798485221906_16owfk",
@@ -689154,7 +689186,7 @@
       "ICVD0xc5sxVjN4lRNuOv"
     ],
     "commentator": "غير مدرج",
-    "lastUpdated": "2027-01-02T09:56:07.102638+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459577+02:00"
   },
   {
     "id": "m_1798485221927_7211q5",
@@ -690940,7 +690972,7 @@
       "C1FLe97STr5OEaUgbRKg"
     ],
     "commentator": "عامر الخوذيري",
-    "lastUpdated": "2027-01-02T09:56:07.103019+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459819+02:00"
   },
   {
     "id": "m_1798485221959_nua7u7",
@@ -690985,7 +691017,7 @@
       "7pvszqDUpJ5lMeMZaixk"
     ],
     "commentator": "هشام فرج",
-    "lastUpdated": "2027-01-02T09:56:07.103059+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459843+02:00"
   },
   {
     "id": "m_1798485221884_1i0emn",
@@ -693303,7 +693335,7 @@
       "zGaJhfSxTMzdJBCKDhGz"
     ],
     "commentator": "نوفل باشي",
-    "lastUpdated": "2027-01-02T09:56:07.102017+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459126+02:00"
   },
   {
     "id": "m_1798485221941_rdaskq",
@@ -693378,6 +693410,6 @@
       "vgpETabZKxnpTapXcoye"
     ],
     "commentator": "",
-    "lastUpdated": "2027-01-02T09:56:07.103032+02:00"
+    "lastUpdated": "2027-01-02T16:56:56.459826+02:00"
   }
 ]
